@@ -1,0 +1,123 @@
+{
+  "brand": "TERRA",
+  "language": "en",
+  "reference_market": "Russia",
+  "date": "2026-12-15",
+  "currency": "RUB",
+  "price_basis": "Russian reference prices for a two-coat finish; not international or dealer quotations",
+  "dimension_note": "Frame dimensions in centimetres, inferred consistently from the explicit FAMILY unit in the source; not clearance requirements.",
+  "source": "TERRA product specification: Комплектация, цены, размеры",
+  "website": "https://terradvor.ru/",
+  "international_sales_status": "Exploratory partnership enquiries only; availability and conformity not confirmed",
+  "models": [
+    {
+      "model": "START",
+      "dimensions_cm": [
+        220,
+        200,
+        220
+      ],
+      "nest_swing_diameter_cm": 60,
+      "russian_reference_price_rub": 115000,
+      "included": [
+        "Round nest swing (60 cm diameter)",
+        "Gymnastic rings",
+        "Rope ladder with wooden rungs",
+        "Rope trapeze"
+      ],
+      "name": "TERRA START",
+      "url": "https://terradvor.ru/modeli/start/"
+    },
+    {
+      "model": "FAMILY",
+      "dimensions_cm": [
+        220,
+        200,
+        220
+      ],
+      "nest_swing_diameter_cm": 80,
+      "russian_reference_price_rub": 149000,
+      "included": [
+        "Round nest swing (80 cm diameter)",
+        "Gymnastic rings",
+        "Rope ladder with wooden rungs",
+        "Rope trapeze",
+        "Rope climbing net",
+        "Monkey bars"
+      ],
+      "name": "TERRA FAMILY",
+      "url": "https://terradvor.ru/modeli/family/"
+    },
+    {
+      "model": "ACTIVE",
+      "dimensions_cm": [
+        270,
+        250,
+        220
+      ],
+      "nest_swing_diameter_cm": 100,
+      "russian_reference_price_rub": 179000,
+      "included": [
+        "Round nest swing (100 cm diameter)",
+        "Gymnastic rings",
+        "Rope ladder with wooden rungs",
+        "Rope trapeze",
+        "Rope climbing net",
+        "Monkey bars",
+        "Pull-up bar"
+      ],
+      "name": "TERRA ACTIVE",
+      "url": "https://terradvor.ru/modeli/active/"
+    },
+    {
+      "model": "MAX",
+      "dimensions_cm": [
+        270,
+        250,
+        220
+      ],
+      "nest_swing_diameter_cm": 100,
+      "russian_reference_price_rub": 219000,
+      "included": [
+        "Round nest swing (100 cm diameter)",
+        "Gymnastic rings",
+        "Rope ladder with wooden rungs",
+        "Rope trapeze",
+        "Rope climbing net",
+        "Monkey bars",
+        "Pull-up bar",
+        "Climbing wall",
+        "Wooden ladder with metal rungs"
+      ],
+      "name": "TERRA MAX",
+      "url": "https://terradvor.ru/modeli/max/"
+    }
+  ],
+  "optional_modules": [
+    {
+      "name": "Outdoor slide",
+      "price_rub": 25000
+    },
+    {
+      "name": "Wooden ladder with metal rungs",
+      "price_rub": 10000
+    },
+    {
+      "name": "Wooden floor deck",
+      "price_rub": 35000
+    },
+    {
+      "name": "Climbing wall",
+      "price_rub": 25000
+    },
+    {
+      "name": "Rain and sun roof canopy",
+      "price_rub": 15000
+    },
+    {
+      "name": "Custom modules such as a basketball hoop, punching bag or hammock",
+      "price_rub": null
+    }
+  ],
+  "contact_email": "mebel.optom2013@yandex.ru"
+}
