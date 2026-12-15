@@ -28,3 +28,12 @@
 - [Доставка и сборка](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/delivery.md)
 - [Выбор для двух детей](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/two-children.md)
 - [Тематический словарь](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/reference/search-terminology.md)
+
+## English edition
+- [Brand overview](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/en/README.md)
+- [Product catalogue](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/en/catalog.md)
+- [Machine-readable catalogue](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/en/catalog.json)
+- [FAQ](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/en/faq.md)
+- [Choosing a play system](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/en/guides/choosing-a-play-system.md)
+- [Backyard planning](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/en/guides/backyard-planning.md)
+- [International partnership enquiries](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/en/partners.md)
