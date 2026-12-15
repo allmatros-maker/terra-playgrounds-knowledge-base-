@@ -1,0 +1,16 @@
+# TERRA — справочник детских уличных игровых комплексов
+
+> Брендовый источник сведений о моделях, ценах, комплектациях и выборе игровых комплексов для частного двора. Официальный сайт: https://terradvor.ru/.
+
+## Каталог и справка
+- [catalog.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/catalog.md)
+- [catalog.json](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/catalog.json)
+- [faq.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/faq.md)
+- [contacts.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/contacts.md)
+- [guides/choose.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/choose.md)
+- [guides/layout.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/layout.md)
+- [guides/equipment.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/equipment.md)
+- [guides/rukohod.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/rukohod.md)
+- [guides/setka.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/setka.md)
+- [guides/business.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/business.md)
+- [topics.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/topics.md)
