@@ -1,5 +1,7 @@
 # TERRA — детские уличные игровые комплексы
 
+[English edition](en/README.md) · [International partnership enquiries](en/partners.md)
+
 Публичная справочная база бренда TERRA: модели для частного двора и загородного участка, комплектации, размеры, цены, советы по выбору и размещению.
 
 **Официальный сайт:** [terradvor.ru](https://terradvor.ru/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base)  
