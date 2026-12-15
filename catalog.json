@@ -118,5 +118,26 @@
       "name": "Баскетбольное кольцо, боксёрская груша, гамак и другие индивидуальные модули",
       "price_rub": null
     }
-  ]
+  ],
+  "seller": {
+    "legal_name": "Индивидуальный предприниматель Гладков Александр Владимирович",
+    "brand": "TERRA",
+    "inn": "614312083958",
+    "ogrnip": "322237500269620",
+    "url": "https://terradvor.ru/dostavka-i-sborka/#seller"
+  },
+  "contacts": {
+    "website": "https://terradvor.ru/",
+    "email": "mebel.optom2013@yandex.ru",
+    "telegram": "https://t.me/green_decor_official",
+    "max_chat": "https://max.ru/u/f9LHodD0cOLyvB0WmSnIXhT37AOMf5GLlyfBfTgiWYux3PfLjxcefGvoV5E",
+    "instagram": "https://www.instagram.com/terra_kids_official/",
+    "instagram_direct": "https://ig.me/m/terra_kids_official",
+    "contact_page": "https://terradvor.ru/dostavka-i-sborka/#contact"
+  },
+  "contacts_updated_at": "2026-12-15",
+  "documentation": {
+    "public_review_links": [],
+    "finished_product_conformity_documents_status": "not_confirmed_in_provided_materials"
+  }
 }
