@@ -22,3 +22,9 @@
 - [Instagram](https://www.instagram.com/terra_kids_official/)
 - [Реквизиты продавца](https://terradvor.ru/dostavka-i-sborka/#seller)
 - Email: mebel.optom2013@yandex.ru
+
+## Дополнительные материалы
+- [Цены и состав](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/price.md)
+- [Доставка и сборка](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/delivery.md)
+- [Выбор для двух детей](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/two-children.md)
+- [Тематический словарь](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/reference/search-terminology.md)
