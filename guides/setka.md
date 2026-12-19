@@ -15,4 +15,4 @@
 Адаптация редакционного черновика TERRA от 13.12.2026; факт публикации на основном сайте не подтверждён.
 
 
-[Каталог](../catalog.md) · [Контакты](../contacts.md) · [Сайт TERRA](https://terradvor.ru/)
+[Каталог](../catalog.md) · [Контакты](../contacts.md) · [Сайт TERRA](https://terradvor.ru/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base&utm_content=guides_setka)

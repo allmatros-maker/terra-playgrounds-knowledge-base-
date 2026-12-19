@@ -9,4 +9,4 @@ START — качели-гнездо, кольца, канатная лестни
 Уточняйте допустимый возраст, нагрузки, монтажную схему и необходимые расстояния для выбранной конфигурации. Фотография не заменяет проверку технической документации.
 
 
-[Каталог](../catalog.md) · [Контакты](../contacts.md) · [Сайт TERRA](https://terradvor.ru/)
+[Каталог](../catalog.md) · [Контакты](../contacts.md) · [Сайт TERRA](https://terradvor.ru/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base&utm_content=guides_choose)

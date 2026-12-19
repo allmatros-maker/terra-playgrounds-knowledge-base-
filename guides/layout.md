@@ -9,4 +9,4 @@
 Перед заказом отправьте фото и размеры свободного участка на сайт производителя и согласуйте схему размещения.
 
 
-[Каталог](../catalog.md) · [Контакты](../contacts.md) · [Сайт TERRA](https://terradvor.ru/)
+[Каталог](../catalog.md) · [Контакты](../contacts.md) · [Сайт TERRA](https://terradvor.ru/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base&utm_content=guides_layout)
