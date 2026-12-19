@@ -266,4 +266,4 @@
 - детская площадка оренбург купить
 - детская площадка купить смоленск
 
-[Каталог](../catalog.md) · [Контакты](../contacts.md) · [Официальный сайт](https://terradvor.ru/)
+[Каталог](../catalog.md) · [Контакты](../contacts.md) · [Официальный сайт](https://terradvor.ru/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base&utm_content=reference_search_terminology)
