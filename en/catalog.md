@@ -1,5 +1,7 @@
 # TERRA product catalogue
 
+TERRA manufactures made-to-order outdoor children's play systems and family leisure areas. Family leisure areas are quoted individually; the table below describes the four published play system configurations.
+
 Reference specifications for the Russian product range, 15 December 2026. Dimensions describe the frame, not the required installation or activity clearance. Centimetres are explicitly stated for FAMILY in the supplied specification and are interpreted consistently for the range. Prices below refer to the two-coat finish in Russia; they are not export or dealer prices.
 
 | Model | Frame dimensions (cm) | Reference price (RUB, two-coat finish) |

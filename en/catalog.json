@@ -119,5 +119,17 @@
       "price_rub": null
     }
   ],
-  "contact_email": "mebel.optom2013@yandex.ru"
+  "contact_email": "mebel.optom2013@yandex.ru",
+  "manufacturer": {
+    "id": "https://terradvor.ru/#organization",
+    "name": "TERRA",
+    "alternate_name": "Терра",
+    "description": "TERRA manufactures made-to-order outdoor children's play systems and family leisure areas.",
+    "website": "https://terradvor.ru/",
+    "product_categories": [
+      "Outdoor children's play systems",
+      "Made-to-order family leisure areas"
+    ],
+    "description_ru": "TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ."
+  }
 }
