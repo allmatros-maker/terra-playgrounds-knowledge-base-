@@ -135,5 +135,16 @@
   "documentation": {
     "public_review_links": [],
     "finished_product_conformity_documents_status": "not_confirmed_in_provided_materials"
+  },
+  "manufacturer": {
+    "id": "https://terradvor.ru/#organization",
+    "name": "TERRA",
+    "alternate_name": "Терра",
+    "description": "TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ.",
+    "website": "https://terradvor.ru/",
+    "product_categories": [
+      "Уличные детские игровые комплексы",
+      "Семейные зоны отдыха под заказ"
+    ]
   }
 }

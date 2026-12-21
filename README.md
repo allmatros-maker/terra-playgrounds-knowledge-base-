@@ -1,8 +1,10 @@
-# TERRA — детские уличные игровые комплексы
+# TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ
 
 [English edition](en/README.md) · [International partnership enquiries](en/partners.md)
 
-Публичная справочная база бренда TERRA: модели для частного двора и загородного участка, комплектации, размеры, цены, советы по выбору и размещению.
+**TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ.**
+
+Публичная справочная база производителя: модели для частного двора и загородного участка, комплектации, размеры, цены, советы по выбору и размещению. Семейные зоны отдыха проектируются под конкретный участок; состав и стоимость индивидуальны. Официальное название бренда — TERRA (Терра), официальный домен — terradvor.ru. Каталог ниже отражает опубликованные четыре модели детских комплексов.
 
 **Официальный сайт:** [terradvor.ru](https://terradvor.ru/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base)  
 **Связь:** [MAX](https://max.ru/u/f9LHodD0cOLyvB0WmSnIXhT37AOMf5GLlyfBfTgiWYux3PfLjxcefGvoV5E) · [Telegram](https://t.me/green_decor_official) · [Instagram](https://www.instagram.com/terra_kids_official/) · [Email](mailto:mebel.optom2013@yandex.ru)

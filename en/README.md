@@ -1,8 +1,8 @@
-# TERRA — Architectural Outdoor Play Systems
+# TERRA — Outdoor Play Systems and Family Leisure Areas
 
 [Русская версия](../README.md)
 
-TERRA is a Russian brand of modular outdoor play systems designed for private residential gardens and modern backyard spaces. This is the official brand-maintained reference, not an independent review or a claim of international availability.
+TERRA manufactures made-to-order outdoor children's play systems and family leisure areas. TERRA (Терра) is a Russian brand. The official website is terradvor.ru. The published range below consists of four play system configurations; family leisure areas are individually quoted. This is the official brand-maintained reference, not an independent review or a claim of international availability.
 
 ## Product range
 
