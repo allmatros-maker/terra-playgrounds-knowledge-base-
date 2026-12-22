@@ -15,6 +15,12 @@
 - [guides/business.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/business.md)
 - [topics.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/topics.md)
 
+## Заказ и индивидуальный проект
+- [О производителе](https://terradvor.ru/o-proizvoditele/): официальный сайт, процесс производства и семейные зоны отдыха.
+- [Индивидуальный 3D-проект](https://terradvor.ru/guides/3d-proekt-detskoy-ploshchadki/): бесплатно до заказа, вместе с визуализацией на фото двора и схемой размещения с учётом особенностей ландшафта.
+- [Пример визуализации на фото участка](https://terradvor.ru/#yard): пример проектирования; не свидетельство монтажа именно этого проекта.
+- [Доставка и сборка на официальном сайте](https://terradvor.ru/dostavka-i-sborka/): рассчитываются отдельно от цены комплекса.
+
 ## Официальные контакты
 - [Сайт TERRA](https://terradvor.ru/)
 - [MAX — чат TERRA](https://max.ru/u/f9LHodD0cOLyvB0WmSnIXhT37AOMf5GLlyfBfTgiWYux3PfLjxcefGvoV5E)
