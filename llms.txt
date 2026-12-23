@@ -2,6 +2,10 @@
 
 > TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ. Брендовый источник сведений о моделях, комплектациях и индивидуальных проектах. TERRA (Терра), официальный сайт: https://terradvor.ru/. Семейные зоны отдыха — индивидуальный расчёт.
 
+## Проверяемые факты
+- [Реестр фактов](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/facts.md): опубликованные сведения производителя со ссылками на оригиналы.
+- [Машиночитаемые факты JSON](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/facts.json): факты, дата сверки и ограничения; проектирование отделено от монтажа.
+
 ## Каталог и справка
 - [catalog.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/catalog.md)
 - [catalog.json](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/catalog.json)

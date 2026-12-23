@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "publisher": "TERRA",
+  "scope": "Только факты, сверенные с опубликованными материалами производителя; не независимая верификация.",
+  "checked_at": "2026-12-23",
+  "website_source_revision": "8ba413fcc02921069cff1881b4aa361d9a443eae",
+  "catalog_revision": "2026-12-15",
+  "facts": [
+    {
+      "id": "brand",
+      "claim": "TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/o-proizvoditele/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": null
+    },
+    {
+      "id": "frame",
+      "claim": "Для представленных уличных моделей каркас из клеёного бруса 100 × 100 мм; древесина дважды шлифуется, кромки скругляются фрезой.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/o-proizvoditele/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": null
+    },
+    {
+      "id": "finish",
+      "claim": "В комплектации с покрытием в два слоя используется краска с антисептиком; стальные угловые соединения толщиной 3 мм имеют порошковое покрытие.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/o-proizvoditele/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Это описание материалов и процесса, не результаты испытаний."
+    },
+    {
+      "id": "model-start",
+      "claim": {
+        "model": "TERRA START",
+        "frame_cm": [
+          220,
+          200,
+          220
+        ],
+        "planning_space_cm": [
+          420,
+          450
+        ],
+        "nest_swing_cm": 60,
+        "ordinary_price_rub": 115000,
+        "included": [
+          "Качели уличные круглые «Гнездо», диаметр 60 см",
+          "Кольца гимнастические",
+          "Лестница канатная с деревянными перекладинами",
+          "Канат-трапеция"
+        ]
+      },
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/modeli/start/",
+        "https://terradvor.ru/catalog.json",
+        "https://terradvor.ru/guides/razmery-ploshchadki/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Обычная стоимость с двухслойным покрытием, доставка и сборка отдельно. Место для стандартного размещения — ориентир, не заключение о безопасности."
+    },
+    {
+      "id": "model-family",
+      "claim": {
+        "model": "TERRA FAMILY",
+        "frame_cm": [
+          220,
+          200,
+          220
+        ],
+        "planning_space_cm": [
+          420,
+          450
+        ],
+        "nest_swing_cm": 80,
+        "ordinary_price_rub": 149000,
+        "included": [
+          "Качели уличные круглые «Гнездо», диаметр 80 см",
+          "Кольца гимнастические",
+          "Лестница канатная с деревянными перекладинами",
+          "Канат-трапеция",
+          "Верёвочная сетка",
+          "Рукоход"
+        ]
+      },
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/modeli/family/",
+        "https://terradvor.ru/catalog.json",
+        "https://terradvor.ru/guides/razmery-ploshchadki/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Обычная стоимость с двухслойным покрытием, доставка и сборка отдельно. Место для стандартного размещения — ориентир, не заключение о безопасности."
+    },
+    {
+      "id": "model-active",
+      "claim": {
+        "model": "TERRA ACTIVE",
+        "frame_cm": [
+          270,
+          250,
+          220
+        ],
+        "planning_space_cm": [
+          470,
+          500
+        ],
+        "nest_swing_cm": 100,
+        "ordinary_price_rub": 179000,
+        "included": [
+          "Качели уличные круглые «Гнездо», диаметр 100 см",
+          "Кольца гимнастические",
+          "Лестница канатная с деревянными перекладинами",
+          "Канат-трапеция",
+          "Верёвочная сетка",
+          "Рукоход",
+          "Турник"
+        ]
+      },
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/modeli/active/",
+        "https://terradvor.ru/catalog.json",
+        "https://terradvor.ru/guides/razmery-ploshchadki/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Обычная стоимость с двухслойным покрытием, доставка и сборка отдельно. Место для стандартного размещения — ориентир, не заключение о безопасности."
+    },
+    {
+      "id": "model-max",
+      "claim": {
+        "model": "TERRA MAX",
+        "frame_cm": [
+          270,
+          250,
+          220
+        ],
+        "planning_space_cm": [
+          470,
+          450
+        ],
+        "nest_swing_cm": 100,
+        "ordinary_price_rub": 219000,
+        "included": [
+          "Качели уличные круглые «Гнездо», диаметр 100 см",
+          "Кольца гимнастические",
+          "Лестница канатная с деревянными перекладинами",
+          "Канат-трапеция",
+          "Верёвочная сетка",
+          "Рукоход",
+          "Турник",
+          "Скалодром",
+          "Лестница деревянная с металлическими перекладинами"
+        ]
+      },
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/modeli/max/",
+        "https://terradvor.ru/catalog.json",
+        "https://terradvor.ru/guides/razmery-ploshchadki/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Обычная стоимость с двухслойным покрытием, доставка и сборка отдельно. Место для стандартного размещения — ориентир, не заключение о безопасности."
+    },
+    {
+      "id": "slide",
+      "claim": "Горка не входит в базовый состав ни одной из четырёх моделей; заказывается отдельно.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/catalog.json",
+        "https://terradvor.ru/guides/detskaya-ploshchadka-s-gorkoy/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": null
+    },
+    {
+      "id": "project",
+      "claim": "До заказа TERRA бесплатно подготовит индивидуальный 3D-проект, визуализацию на фото двора и схему размещения с учётом особенностей ландшафта.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/o-proizvoditele/",
+        "https://terradvor.ru/guides/3d-proekt-detskoy-ploshchadki/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Фото не заменяет замеры; визуализация не свидетельствует о монтаже."
+    },
+    {
+      "id": "custom",
+      "claim": "Можно обсуждать число модулей, состав игровых элементов, размеры и цвет, включая палитру RAL.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/guides/detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": null
+    },
+    {
+      "id": "delivery",
+      "claim": "Доставку и сборку рассчитывают отдельно; публичная география доставки — Россия, кроме Сибири и Дальнего Востока.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/dostavka-i-sborka/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Уточнять исключения, сроки и возможность монтажа индивидуально."
+    },
+    {
+      "id": "business",
+      "claim": "Для объекта с посетителями сначала проверяются назначение и требования к конкретной комплектации.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/o-proizvoditele/",
+        "https://terradvor.ru/guides/detskaya-ploshchadka-dlya-bazy-otdyha/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Не заявлять соответствие требованиям или маркировку без подтверждающих документов."
+    },
+    {
+      "id": "seller",
+      "claim": "Официальный продавец и контакты находятся на сайте TERRA.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/dostavka-i-sborka/#seller",
+        "https://terradvor.ru/dostavka-i-sborka/#contact"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": null
+    },
+    {
+      "id": "case-design-01",
+      "claim": "В опубликованном примере индивидуального проектирования для участка 5,2 × 3,5 м подготовлены два варианта двухмодульного комплекса.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/guides/detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Стадия: проектирование. Нет подтверждения монтажа или отзыва; не объединять с другими проектами."
+    },
+    {
+      "id": "case-design-02",
+      "claim": "В опубликованном двухмодульном эскизе каркас 440 × 200 см.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/guides/detskiy-kompleks-odin-ili-dva-modulya/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Габарит эскиза; не зона размещения, не подтверждение выполнения заказа."
+    },
+    {
+      "id": "evidence-process",
+      "claim": "На странице о производителе опубликованы видео процесса изготовления, фото бруса и обработки кромок, а также фотографии комплексов в частных дворах.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/o-proizvoditele/"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Материалы опубликованы самим производителем; не независимые отзывы. Не приписывать конкретному проекту без доказательств."
+    }
+  ]
+}
