@@ -263,29 +263,30 @@
       "language": "ru",
       "publisher": "TERRA",
       "audience": "B2C",
-      "description": "Чем турник отличается от рукохода, в какой модели TERRA есть оба элемента и сколько места занимают каркасы ACTIVE и FAMILY.",
+      "description": "У ACTIVE и MAX есть турник и рукоход. У FAMILY есть рукоход, но нет отдельного турника. Сравните цены и размеры моделей TERRA.",
       "topics": [
         "турник",
         "рукоход",
         "ACTIVE",
+        "MAX",
         "FAMILY",
         "спортивный комплекс"
       ],
       "questions": [
         "Чем турник отличается от рукохода?",
-        "В какой модели TERRA есть турник?"
+        "В каких моделях TERRA есть турник?"
       ],
       "date_published": null,
-      "date_modified": null,
-      "sitemap_lastmod": "2026-12-09",
+      "date_modified": "2026-12-23",
+      "sitemap_lastmod": "2026-12-23",
       "snapshot_date": "2026-12-23",
-      "source_html_sha256": "9dd1a26117c3419272779574785521bdfbd639ef02cab369897091b5986d9077",
+      "source_html_sha256": "cdfb6ecd491b36bc608d9a0d123328e32373362718b5ed6e639b0e339b609782",
       "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
       "markdown_path": "articles/detskaya-ploshchadka-s-turnikom.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-s-turnikom.md",
       "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-s-turnikom.md",
       "headings": [],
-      "markdown_sha256": "030f959e30f673366d6d947ddcfadbd810d5706d334f9e2e81dbf830ab646a36"
+      "markdown_sha256": "c6726965fbed03bbbfb9b4f7cf494a03b4c9ee4fcebfd4ffb2521b61d917a7cb"
     },
     {
       "id": "detskaya-ploshchadka-s-kachelyami-gnezdom",
@@ -330,7 +331,7 @@
       "language": "ru",
       "publisher": "TERRA",
       "audience": "B2C",
-      "description": "Как подготовить участок и подъезд, что сообщить для расчёта доставки и сборки детского комплекса и что проверить после монтажа.",
+      "description": "Что нужно для расчёта доставки и сборки детской площадки TERRA: что измерить во дворе, какие фото прислать и чем срок изготовления отличается от срока перевозки.",
       "topics": [
         "доставка",
         "сборка",
@@ -343,10 +344,10 @@
         "Какие данные нужны для расчёта доставки?"
       ],
       "date_published": null,
-      "date_modified": null,
-      "sitemap_lastmod": null,
+      "date_modified": "2026-12-23",
+      "sitemap_lastmod": "2026-12-23",
       "snapshot_date": "2026-12-23",
-      "source_html_sha256": "288193bc69530d6862834dc5a4810340fb0fbfb485c3bcc795731b8610317c05",
+      "source_html_sha256": "a29686d2f07a9906e58461f69d398ce9a9e8eb383bbfd3e6e90b8c14236a4cb9",
       "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
       "markdown_path": "articles/detskaya-ploshchadka-s-dostavkoy-i-sborkoy.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-s-dostavkoy-i-sborkoy.md",
@@ -356,7 +357,7 @@
         "Как замерить место",
         "Что уточнить в расчёте"
       ],
-      "markdown_sha256": "0f41d53a1c68701b1051f33466daaf924d59b805f0edd02659d2259f7f525644"
+      "markdown_sha256": "9f685d92f4120eac3a034b7e7c4858b2f4d273fc3100f79b3a676d911b5d4c1d"
     },
     {
       "id": "detskaya-ploshchadka-so-skalodromom",
