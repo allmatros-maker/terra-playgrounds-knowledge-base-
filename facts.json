@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publisher": "TERRA",
-  "scope": "Только факты, сверенные с опубликованными материалами производителя; не независимая верификация.",
+  "scope": "Только факты, сверенные с опубликованными материалами производителя; не независимая верификация. Исходные 18 фактов относятся к прежнему срезу данных; восемь фактов с префиксом family- — отдельная коллекция по её собственной странице.",
   "checked_at": "2026-12-23",
   "website_source_revision": "ede46ffd450dadc314e5e9dd9c476d6361314af7",
   "catalog_revision": "2026-12-15",
@@ -287,6 +287,168 @@
       ],
       "checked_at": "2026-12-23",
       "qualifier": "Условия различаются по типу договора и наличию недостатка. Ссылка ведёт на полный актуальный текст, не на универсальное обещание возврата."
+    },
+    {
+      "id": "family-model-duo",
+      "claim": {
+        "model": "TERRA DUO",
+        "module_count": 2,
+        "child_section": true,
+        "frame_cm": [
+          430,
+          200,
+          220
+        ],
+        "retail_standard_kit_price_rub": 345000,
+        "visible_configuration": [
+          "Качели-гнездо, скалодром, сетка для лазанья, рукоход, турник и лестница с металлическими перекладинами.",
+          "Для взрослых: двухместные подвесные качели, тент Oxford, четыре подушки и декоративная панель с прорезями."
+        ]
+      },
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/#duo",
+        "https://terradvor.ru/semeynye-zony-otdyha/#models",
+        "https://terradvor.ru/semeynye-zony-otdyha/#requirements"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Стандартный комплект; розничная цена, доставка и сборка отдельно. Размеры каркаса/статические габариты не являются безопасной зоной установки; 3D-визуализация не свидетельствует о монтаже."
+    },
+    {
+      "id": "family-model-chill",
+      "claim": {
+        "model": "TERRA CHILL",
+        "module_count": 2,
+        "child_section": true,
+        "frame_cm": [
+          430,
+          200,
+          220
+        ],
+        "retail_standard_kit_price_rub": 387000,
+        "length_with_shelf_cm": 450,
+        "shelf_plywood_mm": 21,
+        "climbing_holds": 8,
+        "nest_swing_cm": 100,
+        "visible_configuration": [
+          "Гнездо 100 см, скалодром с восемью зацепами, сетка для лазанья, рукоход, турник и лестница.",
+          "Для взрослых: натяжная сетка для лежания, две подушки Oxford, боковая полка из фанеры 21 мм, тент и десять вертикальных реек."
+        ]
+      },
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/#chill",
+        "https://terradvor.ru/semeynye-zony-otdyha/#models",
+        "https://terradvor.ru/semeynye-zony-otdyha/#requirements"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Стандартный комплект; розничная цена, доставка и сборка отдельно. Размеры каркаса/статические габариты не являются безопасной зоной установки; 3D-визуализация не свидетельствует о монтаже."
+    },
+    {
+      "id": "family-model-zen",
+      "claim": {
+        "model": "TERRA ZEN",
+        "module_count": 1,
+        "child_section": false,
+        "frame_cm": [
+          220,
+          200,
+          220
+        ],
+        "retail_standard_kit_price_rub": 275000,
+        "overall_static_dimensions_cm_approx": [
+          249.6,
+          205.2,
+          220.6
+        ],
+        "visible_configuration": [
+          "Без детской секции. Натяжная сетка для лежания, две подушки, боковая полка, тент Oxford, две шторы Oxford с подхватами и задняя стенка из десяти реек.",
+          "Отдельное место для спокойного отдыха."
+        ]
+      },
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/#zen",
+        "https://terradvor.ru/semeynye-zony-otdyha/#models",
+        "https://terradvor.ru/semeynye-zony-otdyha/#requirements"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Стандартный комплект; розничная цена, доставка и сборка отдельно. Размеры каркаса/статические габариты не являются безопасной зоной установки; 3D-визуализация не свидетельствует о монтаже."
+    },
+    {
+      "id": "family-collection-terms",
+      "claim": {
+        "model_count": 3,
+        "frame_glued_timber_mm": [
+          100,
+          100
+        ],
+        "slide_not_included": [
+          "DUO",
+          "CHILL"
+        ],
+        "price_scope": "Розничные цены стандартных комплектов; индивидуальный проект, доставка и сборка рассчитываются отдельно."
+      },
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/#models",
+        "https://terradvor.ru/semeynye-zony-otdyha/#faq"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Сроки и цена индивидуального проекта согласуются; реквизит рендеров не входит в комплект."
+    },
+    {
+      "id": "family-project-process",
+      "claim": "Проектируем, производим, организуем доставку и сборку. Согласуем этапы заказа и стоимость каждого заранее фиксируем в расчёте. Покажите участок, существующие зоны и расскажите, как гости проводят время. Подберём состав, обсудим оформление и подготовим схему. Это проект семейной зоны, а не всего отеля. Знакомимся с объектом: Тип территории, фото или план, свободные размеры и сценарии отдыха. Проектируем: Схема размещения, 3D-визуализация, согласование состава и внешнего вида. Согласуем расчёт: Спецификация, отдельная стоимость работ, доставка, сборка и документы. Производим: Изготавливаем по согласованному договору и спецификации. Доставляем и собираем: Согласуем способ доставки, место выгрузки и условия монтажа.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/#proekt"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Пример визуализации детского комплекса на фото частного участка не является фото монтажа семейной зоны. Семейный проект — не проект всего отеля."
+    },
+    {
+      "id": "family-business-and-documents",
+      "claim": "Работаем с юридическими лицами и индивидуальными предпринимателями официально. Согласуем проект, комплектацию и расчёт, оформляем договор и спецификацию к заказу, выставляем счёт. Оплата — на расчётный счёт. Предоставляем согласованные договором отчётные и закрывающие документы. До оформления заказа фиксируем всё в расчёте и спецификации. Итог зависит от комплектации и условий объекта.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/#zakaz",
+        "https://terradvor.ru/semeynye-zony-otdyha/#faq"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Отчётные и закрывающие документы определяются договором; соответствие конкретной комплектации для гостевого использования подлежит отдельной проверке."
+    },
+    {
+      "id": "family-use-and-site",
+      "claim": "Для территории, доступной гостям, отдельно уточняем назначение оборудования, режим эксплуатации, размещение и требования к документации. Согласование комплектации не заменяет проверку соответствия условиям использования. До монтажа необходимо согласовать основание, крепление, отступы, проходы и обслуживание. Размеры каркаса не определяют безопасную зону установки. Сетки CHILL и ZEN предназначены только для лежания, не для прыжков или йоги.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/#requirements",
+        "https://terradvor.ru/semeynye-zony-otdyha/#models",
+        "https://terradvor.ru/semeynye-zony-otdyha/#home",
+        "https://terradvor.ru/semeynye-zony-otdyha/#faq"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Не утверждать соответствие, нагрузки или готовность к гостевому использованию без подтверждённых документов. Зона не заменяет присмотр за детьми."
+    },
+    {
+      "id": "family-request-and-timing",
+      "claim": "Тип объекта, город, размеры свободного участка, желаемый сценарий и срок. Фото или план помогут подобрать расположение. Уточним доставку, монтаж и документацию. Срок изготовления и дату отправки согласуем при расчёте. Длительность индивидуального проекта, доставка и монтаж зависят от состава заказа и объекта.",
+      "source_type": "manufacturer_public",
+      "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/#request",
+        "https://terradvor.ru/semeynye-zony-otdyha/#faq"
+      ],
+      "checked_at": "2026-12-23",
+      "qualifier": "Пользователь копирует или редактирует сообщение сам; автоматической отправки нет. Фиксированный срок четырёх базовых детских моделей не переносить на семейную коллекцию."
     }
-  ]
+  ],
+  "family_collection_source": {
+    "source_url": "https://terradvor.ru/semeynye-zony-otdyha/",
+    "index_path": "family/index.json",
+    "section_path": "family/sections.jsonl",
+    "source_html_sha256": "e086e1b0b92356d86d29036d37f0e7595b68396e145bbda8c984c00a76861c6e",
+    "checked_at": "2026-12-23",
+    "website_source_revision": "b767d7e9f7e77e5c19b5fccfc196b2a4aa9a9d25"
+  }
 }

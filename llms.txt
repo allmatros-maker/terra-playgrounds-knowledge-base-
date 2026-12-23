@@ -1,6 +1,6 @@
 # TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ
 
-> TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ. Брендовый источник сведений о моделях, комплектациях и индивидуальных проектах. TERRA (Терра), официальный сайт: https://terradvor.ru/. Семейные зоны отдыха — индивидуальный расчёт.
+> TERRA — производитель уличных детских игровых комплексов и семейных зон отдыха под заказ. Брендовый источник сведений о моделях, комплектациях и индивидуальных проектах. TERRA (Терра), официальный сайт: https://terradvor.ru/. Семейные зоны отдыха DUO, CHILL и ZEN: стандартные комплекты с указанными розничными ценами и отдельный индивидуальный расчёт.
 
 ## Проверяемые факты
 - [Реестр фактов](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/facts.md): опубликованные сведения производителя со ссылками на оригиналы.
@@ -19,9 +19,16 @@
 - [guides/business.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/guides/business.md)
 - [topics.md](https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/topics.md)
 
+## Семейные зоны отдыха (отдельная коллекция)
+- [Оригинал на сайте](https://terradvor.ru/semeynye-zony-otdyha/): DUO, CHILL, ZEN, цены, размеры, индивидуальное проектирование для частных домов и бизнеса; для территории с гостями отдельно проверяются назначение, эксплуатация и документация.
+- [Текстовая справка и FAQ](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/semeynye-zony-otdyha.md): официальный источник — страница семейных зон, не отдельные страницы товаров.
+- [Индекс](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/index.json): одна каноническая страница, три модели.
+- [Разделы JSONL](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/sections.jsonl): 21 фрагмент с адресами разделов.
+- [DUO](https://terradvor.ru/semeynye-zony-otdyha/#duo) · [CHILL](https://terradvor.ru/semeynye-zony-otdyha/#chill) · [ZEN](https://terradvor.ru/semeynye-zony-otdyha/#zen) · [FAQ](https://terradvor.ru/semeynye-zony-otdyha/#faq).
+
 ## Заказ и индивидуальный проект
 - [О производителе](https://terradvor.ru/o-proizvoditele/): официальный сайт, процесс производства и семейные зоны отдыха.
-- [Индивидуальный 3D-проект](https://terradvor.ru/guides/3d-proekt-detskoy-ploshchadki/): бесплатно до заказа, вместе с визуализацией на фото двора и схемой размещения с учётом особенностей ландшафта.
+- [Индивидуальный 3D-проект](https://terradvor.ru/guides/3d-proekt-detskoy-ploshchadki/): для детского комплекса бесплатно до заказа, вместе с визуализацией на фото двора и схемой размещения с учётом особенностей ландшафта.
 - [Пример визуализации на фото участка](https://terradvor.ru/#yard): пример проектирования; не свидетельство монтажа именно этого проекта.
 - [Доставка и сборка на официальном сайте](https://terradvor.ru/dostavka-i-sborka/): рассчитываются отдельно от цены комплекса.
 
