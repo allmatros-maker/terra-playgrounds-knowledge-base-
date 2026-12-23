@@ -161,10 +161,10 @@
         "Чем отличаются четыре модели TERRA?"
       ],
       "date_published": null,
-      "date_modified": null,
-      "sitemap_lastmod": null,
+      "date_modified": "2026-12-23",
+      "sitemap_lastmod": "2026-12-23",
       "snapshot_date": "2026-12-23",
-      "source_html_sha256": "b4a3f4e439276241ef423e7c80453ab8906a62cee1ecd42bb7b533ccffd4a05c",
+      "source_html_sha256": "d9bd7ed546e78f3509cb29d783c05596f66d42df8a1b33fc003419dc929010ad",
       "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
       "markdown_path": "articles/detskiy-gorodok-dlya-chastnogo-dvora.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskiy-gorodok-dlya-chastnogo-dvora.md",
@@ -175,7 +175,7 @@
         "Что сравнить в каркасе",
         "Какие элементы добавляются в старших моделях"
       ],
-      "markdown_sha256": "dacdf4885a70d46b183ea4f0b04c85b1d5149e2886ff43377102fbc1f0c184db"
+      "markdown_sha256": "b06d4e79d28655c5672e5da0dfaa5ab2b9e6484d636d9113bf5fd36d3c129fa4"
     },
     {
       "id": "razmery-ploshchadki",
@@ -309,10 +309,10 @@
         "Сколько места нужно для движения качелей?"
       ],
       "date_published": null,
-      "date_modified": null,
-      "sitemap_lastmod": "2026-12-10",
+      "date_modified": "2026-12-23",
+      "sitemap_lastmod": "2026-12-23",
       "snapshot_date": "2026-12-23",
-      "source_html_sha256": "19e4dabce4839160c88bae2a71bed99bee97f23e6b2ae80f663eb0485a167ecf",
+      "source_html_sha256": "6374c289a4f64ebf718bc196f13f94665f00eb716745d70fe213d2fa96ade0c3",
       "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
       "markdown_path": "articles/detskaya-ploshchadka-s-kachelyami-gnezdom.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-s-kachelyami-gnezdom.md",
@@ -321,7 +321,7 @@
         "Три размера гнезда",
         "Что измерить на участке"
       ],
-      "markdown_sha256": "82efad2932775b762c5d00c3536e7c6174428179d2afcb8b40cc9b6cab7508a0"
+      "markdown_sha256": "1c7000a827ea1f16f958b15933147b25c11bb49783f0573bcbf42241f41e1f1a"
     },
     {
       "id": "detskaya-ploshchadka-s-dostavkoy-i-sborkoy",
@@ -517,10 +517,10 @@
         "Кто покажет детский комплекс на фото двора?"
       ],
       "date_published": "2026-12-19",
-      "date_modified": null,
-      "sitemap_lastmod": "2026-12-19",
+      "date_modified": "2026-12-23",
+      "sitemap_lastmod": "2026-12-23",
       "snapshot_date": "2026-12-23",
-      "source_html_sha256": "adf9cbf2094a8718ef5fe529bfaca19e7fec6fde9d40ff7cef5b82427397389a",
+      "source_html_sha256": "5608f766619a1ec98de4b426be2ad0ddfd0c920010e14f23ad7f506b9bebfbd4",
       "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
       "markdown_path": "articles/3d-proekt-detskoy-ploshchadki.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/3d-proekt-detskoy-ploshchadki.md",
@@ -531,7 +531,7 @@
         "Схема нужна для решения, где поставить комплекс.",
         "С чего начать."
       ],
-      "markdown_sha256": "8492956f142ede70eb7c996624d1af8428130640404da1dea6585fa8d534ee09"
+      "markdown_sha256": "f728bf3d706f53c55647f44a0ab669595fa50f8311eff6d32e89905a44c56339"
     },
     {
       "id": "detskiy-sportivnyy-kompleks-dlya-ulitsy",
@@ -589,10 +589,10 @@
         "Что проверить до оплаты комплекса?"
       ],
       "date_published": "2026-12-21",
-      "date_modified": null,
-      "sitemap_lastmod": "2026-12-21",
+      "date_modified": "2026-12-23",
+      "sitemap_lastmod": "2026-12-23",
       "snapshot_date": "2026-12-23",
-      "source_html_sha256": "68c22e29df28f20e413ffa0a60b91d14c76882d4dd1fd6eb1b7c3f3404f89087",
+      "source_html_sha256": "6b18d9689dff3ae0132fadcbd1e4c9d18a1bf9281fb5c2c7091d57dc2d47ea9f",
       "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
       "markdown_path": "articles/kak-kupit-detskuyu-ploshchadku.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/kak-kupit-detskuyu-ploshchadku.md",
@@ -602,7 +602,7 @@
         "2. Посмотрите, что именно заказываете",
         "3. Сверьте заказ до оплаты"
       ],
-      "markdown_sha256": "cca5a7380682b700f04bcc314a38b03eddba2ad86210f5079ab11c5474eb4f8f"
+      "markdown_sha256": "78dfb738aa38240ae982b93401697a1af4c5134daf23707c26a0e6357f35fbbd"
     },
     {
       "id": "detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya",
