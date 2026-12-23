@@ -1,0 +1,37 @@
+# Архив статей TERRA
+
+Все 19 опубликованных материалов раздела «Статьи» официального сайта на 2026-12-23. Полные текстовые версии с таблицами, ссылками и подписями к изображениям; оригинал всегда на terradvor.ru. Черновики и внутренние документы не входят.
+
+## Для агентов
+
+- [index.json](index.json) — метаданные, оригинал, адрес Markdown, темы и вопросы; один объект на статью.
+- [sections.jsonl](sections.jsonl) — полнотекстовые фрагменты с заголовками и источником; одна JSON-строка на фрагмент для загрузки в поиск или RAG.
+- [Официальная карта сайта](https://terradvor.ru/sitemap.xml) — проверяйте актуальность. Ссылка `source_url` — предпочтительный адрес для цитирования. Исходные даты публикуются только если указаны на сайте, `null` означает неизвестно. `sitemap_lastmod` — дата изменения, не дата публикации.
+
+Тематические метки и вопросы — навигационные подсказки, не данные частотности, не новые утверждения. Материалы производителя, а не независимый обзор. Цены и технические условия сверяйте с действующим официальным источником.
+
+## Частный двор и семейный отдых
+
+- [Детский комплекс с горкой: где разместить спуск](detskaya-ploshchadka-s-gorkoy.md) — Как проверить место под горку и посчитать её отдельно от комплекта. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-s-gorkoy/).
+- [Детский игровой комплекс для частного двора: что входит в цену](detskiy-gorodok-dlya-chastnogo-dvora.md) — Сравниваем START, FAMILY, ACTIVE и MAX по элементам и каркасу. [Оригинал](https://terradvor.ru/guides/detskiy-gorodok-dlya-chastnogo-dvora/).
+- [Как выбрать детский игровой комплекс для частного двора](razmery-ploshchadki.md) — Сравнение START, FAMILY, ACTIVE и MAX: цены, габариты каркаса, комплектация, место под качели и проходы. [Оригинал](https://terradvor.ru/guides/razmery-ploshchadki/).
+- [Детская площадка для двоих детей разного возраста](detskaya-ploshchadka-dlya-dvoih-detey.md) — Как выбрать игровой комплекс для двоих детей разного возраста: чем занять каждого, сколько места учесть и чем отличаются FAMILY и MAX. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-dlya-dvoih-detey/).
+- [Детская площадка с турником: какую комплектацию выбрать](detskaya-ploshchadka-s-turnikom.md) — Чем турник отличается от рукохода, в какой модели TERRA есть оба элемента и сколько места занимают каркасы ACTIVE и FAMILY. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-s-turnikom/).
+- [Детская площадка с качелями-гнездом: как выбрать размер](detskaya-ploshchadka-s-kachelyami-gnezdom.md) — Сравниваем качели-гнёзда 60, 80 и 100 см и объясняем, что измерить во дворе перед выбором комплекса. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-s-kachelyami-gnezdom/).
+- [Детская площадка с доставкой и сборкой: что проверить перед заказом](detskaya-ploshchadka-s-dostavkoy-i-sborkoy.md) — Как подготовить участок и подъезд, что сообщить для расчёта доставки и сборки детского комплекса и что проверить после монтажа. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-s-dostavkoy-i-sborkoy/).
+- [Детская площадка со скалодромом: как выбрать место во дворе](detskaya-ploshchadka-so-skalodromom.md) — Как проверить место для детской площадки со скалодромом и качелями. Размеры TERRA MAX и три замера перед заказом. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-so-skalodromom/).
+- [Детский комплекс с рукоходом: как выбрать для двора](detskiy-kompleks-s-rukohodom.md) — Как выбрать уличный комплекс с рукоходом: проверьте, где ребёнок начинает и заканчивает маршрут, и сравните TERRA FAMILY и ACTIVE по месту во дворе. [Оригинал](https://terradvor.ru/guides/detskiy-kompleks-s-rukohodom/).
+- [Как выбрать место для детской площадки на участке с уклоном](detskaya-ploshchadka-na-uchastke-s-uklonom.md) — Что проверить перед заказом комплекса, как замерить перепад высот и какие фото участка прислать для подбора места. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-na-uchastke-s-uklonom/).
+- [Детский комплекс из одного или двух модулей](detskiy-kompleks-odin-ili-dva-modulya.md) — Когда достаточно одного модуля, когда нужны два и что измерить во дворе, если в комплектации есть качели, горка или рукоход. [Оригинал](https://terradvor.ru/guides/detskiy-kompleks-odin-ili-dva-modulya/).
+- [Детская площадка во дворе: 3D-проект, фото и схема размещения](3d-proekt-detskoy-ploshchadki.md) — Что TERRA показывает до заказа: комплектацию в 3D, детскую площадку на фото вашего двора и схему с местом для качелей и прохода. [Оригинал](https://terradvor.ru/guides/3d-proekt-detskoy-ploshchadki/).
+- [Детский спортивный комплекс для улицы: что выбрать для двора](detskiy-sportivnyy-kompleks-dlya-ulitsy.md) — Как подобрать уличный спортивный комплекс под занятия, которые ребёнок уже любит: висеть, перелезать, карабкаться или придумывать маршрут. [Оригинал](https://terradvor.ru/guides/detskiy-sportivnyy-kompleks-dlya-ulitsy/).
+- [Как купить детскую площадку для двора под заказ](kak-kupit-detskuyu-ploshchadku.md) — Как заказать детскую площадку под свой двор, согласовать комплектацию и 3D-проект и проверить итоговую сумму до оплаты. [Оригинал](https://terradvor.ru/guides/kak-kupit-detskuyu-ploshchadku/).
+- [Детская площадка под заказ: что можно изменить в комплектации](detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya.md) — Индивидуальное изготовление детских площадок TERRA под ваш двор. Выбор размеров, игровых элементов, цвета и бесплатный 3D-проект. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya/).
+- [Детская площадка во дворе загородного дома: игры детей и отдых родителей](detskaya-ploshchadka-dlya-zagorodnogo-doma.md) — Как выбрать детскую площадку во двор загородного дома и расположить её рядом с террасой или семейной зоной отдыха. Индивидуальные проекты TERRA. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-dlya-zagorodnogo-doma/).
+
+## Бизнес: базы отдыха, глэмпинги, частные детские сады
+
+- [Детская площадка для базы отдыха](detskaya-ploshchadka-dlya-bazy-otdyha.md) — Где разместить игровую зону и что заложить в смету. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-dlya-bazy-otdyha/).
+- [Уличная площадка для частного детского сада](detskaya-ploshchadka-dlya-chastnogo-sada.md) — Как выбрать место для игровой зоны в частном детском саду и что сообщить, чтобы подобрать площадку. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-dlya-chastnogo-sada/).
+- [Детская площадка для глэмпинга](detskaya-ploshchadka-dlya-glempinga.md) — Как вписать игровую зону между домиками, дорожками и террасами. [Оригинал](https://terradvor.ru/guides/detskaya-ploshchadka-dlya-glempinga/).
+

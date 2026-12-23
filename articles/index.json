@@ -1,0 +1,681 @@
+{
+  "schema_version": 1,
+  "publisher": "TERRA",
+  "official_site": "https://terradvor.ru/",
+  "source_sitemap": "https://terradvor.ru/sitemap.xml",
+  "scope": "All published /guides/<slug>/ pages found in the official sitemap and linked from the public article listing; no drafts. Canonical source is always the website, archive is for lookup.",
+  "snapshot_date": "2026-12-23",
+  "article_count": 19,
+  "section_count": 74,
+  "articles": [
+    {
+      "id": "detskaya-ploshchadka-dlya-bazy-otdyha",
+      "title": "Детская площадка для базы отдыха",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-dlya-bazy-otdyha/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2B",
+      "description": "Где разместить игровую зону и что заложить в смету.",
+      "topics": [
+        "B2B",
+        "база отдыха",
+        "планирование",
+        "смета"
+      ],
+      "questions": [
+        "Как выбрать детскую площадку для базы отдыха?",
+        "Как разместить игровую зону для гостей?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "88f78a9a8044e51a7ff7fb161287e7868776a5a9f1eb12b5121961a68db6a643",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-dlya-bazy-otdyha.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-bazy-otdyha.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-dlya-bazy-otdyha.md",
+      "headings": [
+        "Выберите место, которое видно взрослым",
+        "Запросите смету по частям",
+        "Запросить предварительный подбор"
+      ],
+      "markdown_sha256": "ecfc0f85e314868a87b8503453ff7dcf3e12fa4ee6595c9e0ec0bf9af00a4595"
+    },
+    {
+      "id": "detskaya-ploshchadka-dlya-chastnogo-sada",
+      "title": "Уличная площадка для частного детского сада",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-dlya-chastnogo-sada/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2B",
+      "description": "Как выбрать место для игровой зоны в частном детском саду и что сообщить, чтобы подобрать площадку.",
+      "topics": [
+        "B2B",
+        "частный детский сад",
+        "прогулочный двор"
+      ],
+      "questions": [
+        "Как подобрать уличную площадку для частного детского сада?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "e6882aec8f82d5575d3972b15d452af2f528d9db69c2f173336abff95a0a8d04",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-dlya-chastnogo-sada.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-chastnogo-sada.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-dlya-chastnogo-sada.md",
+      "headings": [
+        "Приложите план прогулочного двора",
+        "Запросить предварительный подбор"
+      ],
+      "markdown_sha256": "6603cc0018a511c9800aa53428e724771a945ba162dc726f125ec22f42406632"
+    },
+    {
+      "id": "detskaya-ploshchadka-dlya-glempinga",
+      "title": "Детская площадка для глэмпинга",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-dlya-glempinga/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2B",
+      "description": "Как вписать игровую зону между домиками, дорожками и террасами.",
+      "topics": [
+        "B2B",
+        "глэмпинг",
+        "семейный отель",
+        "ландшафт"
+      ],
+      "questions": [
+        "Как разместить игровую площадку для глэмпинга между домиками?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "69882b492e667b4bcea8344d6f312612ed80ba1ceecd86386e4bf84ae90bc27d",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-dlya-glempinga.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-glempinga.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-dlya-glempinga.md",
+      "headings": [
+        "Нанесите на план деревья и настилы",
+        "Согласуйте вид до расчёта",
+        "Запросить предварительный подбор"
+      ],
+      "markdown_sha256": "f0efb84b865e0acd66a0429e729361a26b10a92e84d8d15757a391d55858a6ff"
+    },
+    {
+      "id": "detskaya-ploshchadka-s-gorkoy",
+      "title": "Детский комплекс с горкой: где разместить спуск",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-s-gorkoy/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как проверить место под горку и посчитать её отдельно от комплекта.",
+      "topics": [
+        "горка",
+        "качели",
+        "комплектация",
+        "размещение"
+      ],
+      "questions": [
+        "Входит ли горка в комплектацию?",
+        "Как разместить спуск горки?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "f5fb395ecfacfdeed8bfb4088ca0ef71e7db1e634296faf09bb1228d29683ff3",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-s-gorkoy.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-s-gorkoy.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-s-gorkoy.md",
+      "headings": [
+        "Нарисуйте спуск на плане двора",
+        "Сравнивайте комплекты по списку"
+      ],
+      "markdown_sha256": "127ff281944de5f493c3aabd5047225265c9db19910bf5a9d4180cd38021b59a"
+    },
+    {
+      "id": "detskiy-gorodok-dlya-chastnogo-dvora",
+      "title": "Детский игровой комплекс для частного двора: что входит в цену",
+      "source_url": "https://terradvor.ru/guides/detskiy-gorodok-dlya-chastnogo-dvora/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Сравниваем START, FAMILY, ACTIVE и MAX по элементам и каркасу.",
+      "topics": [
+        "цена",
+        "комплектация",
+        "клеёный брус",
+        "START",
+        "FAMILY",
+        "ACTIVE",
+        "MAX"
+      ],
+      "questions": [
+        "Что входит в цену детского игрового комплекса?",
+        "Чем отличаются четыре модели TERRA?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "b4a3f4e439276241ef423e7c80453ab8906a62cee1ecd42bb7b533ccffd4a05c",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskiy-gorodok-dlya-chastnogo-dvora.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskiy-gorodok-dlya-chastnogo-dvora.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskiy-gorodok-dlya-chastnogo-dvora.md",
+      "headings": [
+        "Чем отличаются четыре модели",
+        "Что выяснить при сравнении цен",
+        "Что сравнить в каркасе",
+        "Какие элементы добавляются в старших моделях"
+      ],
+      "markdown_sha256": "dacdf4885a70d46b183ea4f0b04c85b1d5149e2886ff43377102fbc1f0c184db"
+    },
+    {
+      "id": "razmery-ploshchadki",
+      "title": "Как выбрать детский игровой комплекс для частного двора",
+      "source_url": "https://terradvor.ru/guides/razmery-ploshchadki/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Сравнение START, FAMILY, ACTIVE и MAX: цены, габариты каркаса, комплектация, место под качели и проходы.",
+      "topics": [
+        "размеры",
+        "каркас",
+        "зона размещения",
+        "4 × 5 м",
+        "5 × 5 м",
+        "план участка",
+        "START",
+        "FAMILY",
+        "ACTIVE",
+        "MAX"
+      ],
+      "questions": [
+        "Какой детский комплекс поместится на участке 4 × 5 м?",
+        "Как подобрать площадку для участка 5 × 5 м?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "c3a40206558ae6b53a7393eefc6c892e717ead0c8990d8e16121da0713b17fde",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/razmery-ploshchadki.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/razmery-ploshchadki.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/razmery-ploshchadki.md",
+      "headings": [
+        "Четыре модели TERRA: цена, размеры и комплектация",
+        "TERRA START",
+        "TERRA FAMILY",
+        "TERRA ACTIVE",
+        "TERRA MAX",
+        "Какой детский комплекс поместится на участке 4 × 5 м?",
+        "Как разместить детскую площадку на участке 5 × 5 м?",
+        "Как понять, поместится ли комплекс"
+      ],
+      "markdown_sha256": "07e7bf7f2a11600334eb35d08dfb4e0f46dafa6a5c02ce21abbb3b383c19cfc2"
+    },
+    {
+      "id": "detskaya-ploshchadka-dlya-dvoih-detey",
+      "title": "Детская площадка для двоих детей разного возраста",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-dlya-dvoih-detey/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как выбрать игровой комплекс для двоих детей разного возраста: чем занять каждого, сколько места учесть и чем отличаются FAMILY и MAX.",
+      "topics": [
+        "двое детей",
+        "разный возраст",
+        "качели",
+        "рукоход",
+        "FAMILY",
+        "MAX"
+      ],
+      "questions": [
+        "Как выбрать детскую площадку для двоих детей разного возраста?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": "2026-12-08",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "6b00c313182b36ceb43b1a060de3c32e285b0f3e9404bec5693d3ebce9a9f70d",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-dlya-dvoih-detey.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-dvoih-detey.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-dlya-dvoih-detey.md",
+      "headings": [
+        "Выберите по одному занятию для каждого",
+        "Примерьте комплекс к двору"
+      ],
+      "markdown_sha256": "33e71ffbfb8b19e33e0ccb2a06d8356ec46ccf4adaf188977eab34ba1eefe796"
+    },
+    {
+      "id": "detskaya-ploshchadka-s-turnikom",
+      "title": "Детская площадка с турником: какую комплектацию выбрать",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-s-turnikom/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Чем турник отличается от рукохода, в какой модели TERRA есть оба элемента и сколько места занимают каркасы ACTIVE и FAMILY.",
+      "topics": [
+        "турник",
+        "рукоход",
+        "ACTIVE",
+        "FAMILY",
+        "спортивный комплекс"
+      ],
+      "questions": [
+        "Чем турник отличается от рукохода?",
+        "В какой модели TERRA есть турник?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": "2026-12-09",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "9dd1a26117c3419272779574785521bdfbd639ef02cab369897091b5986d9077",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-s-turnikom.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-s-turnikom.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-s-turnikom.md",
+      "headings": [],
+      "markdown_sha256": "030f959e30f673366d6d947ddcfadbd810d5706d334f9e2e81dbf830ab646a36"
+    },
+    {
+      "id": "detskaya-ploshchadka-s-kachelyami-gnezdom",
+      "title": "Детская площадка с качелями-гнездом: как выбрать размер",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-s-kachelyami-gnezdom/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Сравниваем качели-гнёзда 60, 80 и 100 см и объясняем, что измерить во дворе перед выбором комплекса.",
+      "topics": [
+        "качели-гнездо",
+        "диаметр 60 80 100 см",
+        "размещение",
+        "START",
+        "FAMILY",
+        "ACTIVE",
+        "MAX"
+      ],
+      "questions": [
+        "Как выбрать диаметр качелей-гнезда?",
+        "Сколько места нужно для движения качелей?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": "2026-12-10",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "19e4dabce4839160c88bae2a71bed99bee97f23e6b2ae80f663eb0485a167ecf",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-s-kachelyami-gnezdom.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-s-kachelyami-gnezdom.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-s-kachelyami-gnezdom.md",
+      "headings": [
+        "Три размера гнезда",
+        "Что измерить на участке"
+      ],
+      "markdown_sha256": "82efad2932775b762c5d00c3536e7c6174428179d2afcb8b40cc9b6cab7508a0"
+    },
+    {
+      "id": "detskaya-ploshchadka-s-dostavkoy-i-sborkoy",
+      "title": "Детская площадка с доставкой и сборкой: что проверить перед заказом",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-s-dostavkoy-i-sborkoy/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как подготовить участок и подъезд, что сообщить для расчёта доставки и сборки детского комплекса и что проверить после монтажа.",
+      "topics": [
+        "доставка",
+        "сборка",
+        "монтаж",
+        "подъезд",
+        "расчёт"
+      ],
+      "questions": [
+        "Что проверить перед доставкой и сборкой детской площадки?",
+        "Какие данные нужны для расчёта доставки?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "288193bc69530d6862834dc5a4810340fb0fbfb485c3bcc795731b8610317c05",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-s-dostavkoy-i-sborkoy.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-s-dostavkoy-i-sborkoy.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-s-dostavkoy-i-sborkoy.md",
+      "headings": [
+        "Что сфотографировать",
+        "Как замерить место",
+        "Что уточнить в расчёте"
+      ],
+      "markdown_sha256": "0f41d53a1c68701b1051f33466daaf924d59b805f0edd02659d2259f7f525644"
+    },
+    {
+      "id": "detskaya-ploshchadka-so-skalodromom",
+      "title": "Детская площадка со скалодромом: как выбрать место во дворе",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-so-skalodromom/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как проверить место для детской площадки со скалодромом и качелями. Размеры TERRA MAX и три замера перед заказом.",
+      "topics": [
+        "скалодром",
+        "MAX",
+        "качели",
+        "размещение",
+        "горка"
+      ],
+      "questions": [
+        "Как выбрать место для детской площадки со скалодромом?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": "2026-12-12",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "6ae33c18db75045ae67161b70f7c4e951d6acad89a17de51997d37e8df00d37f",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-so-skalodromom.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-so-skalodromom.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-so-skalodromom.md",
+      "headings": [
+        "Как выбрать детский комплекс со скалодромом?",
+        "Начните с двух размеров",
+        "Посмотрите, с какой стороны будут качели",
+        "Сразу решите, нужна ли горка"
+      ],
+      "markdown_sha256": "cb71f3af38ef693090f39862652888d139ac7790daf60946956421e6916a08db"
+    },
+    {
+      "id": "detskiy-kompleks-s-rukohodom",
+      "title": "Детский комплекс с рукоходом: как выбрать для двора",
+      "source_url": "https://terradvor.ru/guides/detskiy-kompleks-s-rukohodom/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как выбрать уличный комплекс с рукоходом: проверьте, где ребёнок начинает и заканчивает маршрут, и сравните TERRA FAMILY и ACTIVE по месту во дворе.",
+      "topics": [
+        "рукоход",
+        "спортивный комплекс",
+        "FAMILY",
+        "ACTIVE",
+        "маршрут",
+        "размеры"
+      ],
+      "questions": [
+        "Как выбрать комплекс с рукоходом для частного двора?"
+      ],
+      "date_published": "2026-12-14",
+      "date_modified": null,
+      "sitemap_lastmod": "2026-12-14",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "d46f7a64d4b3e639096ca4608fc15e3e8eb8965ca94cfe8a8420a23bae86f3b4",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskiy-kompleks-s-rukohodom.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskiy-kompleks-s-rukohodom.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskiy-kompleks-s-rukohodom.md",
+      "headings": [
+        "Проследите весь путь от первого хвата до спуска",
+        "FAMILY и ACTIVE: сколько места понадобится",
+        "Как проверить свой двор"
+      ],
+      "markdown_sha256": "a20015aadcdb9cc30f6f5357e92a35dba9e743cb28f00992275a98cad4879379"
+    },
+    {
+      "id": "detskaya-ploshchadka-na-uchastke-s-uklonom",
+      "title": "Как выбрать место для детской площадки на участке с уклоном",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-na-uchastke-s-uklonom/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Что проверить перед заказом комплекса, как замерить перепад высот и какие фото участка прислать для подбора места.",
+      "topics": [
+        "участок с уклоном",
+        "перепад высот",
+        "основание",
+        "ландшафт",
+        "FAMILY"
+      ],
+      "questions": [
+        "Как выбрать игровую площадку для участка с уклоном?",
+        "Как замерять перепад высот?"
+      ],
+      "date_published": "2026-12-15",
+      "date_modified": null,
+      "sitemap_lastmod": "2026-12-15",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "65113c6f225cc514a14a698ad4e575e6d6f1b061a9df4fa16e5c25063a0ce686",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-na-uchastke-s-uklonom.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-na-uchastke-s-uklonom.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-na-uchastke-s-uklonom.md",
+      "headings": [
+        "Сравните два места, а не только два размера каркаса",
+        "Измерьте перепад по углам",
+        "Посмотрите, что происходит после дождя"
+      ],
+      "markdown_sha256": "a61512e32fac6e91ec3f173197fc61a6c47f6c19a5957a8f4acb8ba911923119"
+    },
+    {
+      "id": "detskiy-kompleks-odin-ili-dva-modulya",
+      "title": "Детский комплекс из одного или двух модулей",
+      "source_url": "https://terradvor.ru/guides/detskiy-kompleks-odin-ili-dva-modulya/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Когда достаточно одного модуля, когда нужны два и что измерить во дворе, если в комплектации есть качели, горка или рукоход.",
+      "topics": [
+        "один модуль",
+        "два модуля",
+        "возраст",
+        "комплектация",
+        "размещение"
+      ],
+      "questions": [
+        "Когда выбирать один или два модуля?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "d63948692a99f6bd8531bb4357b3216fe31e2f66bde8f73195569bd472ff6803",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskiy-kompleks-odin-ili-dva-modulya.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskiy-kompleks-odin-ili-dva-modulya.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskiy-kompleks-odin-ili-dva-modulya.md",
+      "headings": [
+        "Когда хватает одного модуля",
+        "Когда второй модуль помогает",
+        "Что приложить к запросу"
+      ],
+      "markdown_sha256": "72338581c6b7e069bcdc3e267c040d54d7f622c0e513bb892a41ba441cd4a206"
+    },
+    {
+      "id": "3d-proekt-detskoy-ploshchadki",
+      "title": "Детская площадка во дворе: 3D-проект, фото и схема размещения",
+      "source_url": "https://terradvor.ru/guides/3d-proekt-detskoy-ploshchadki/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Что TERRA показывает до заказа: комплектацию в 3D, детскую площадку на фото вашего двора и схему с местом для качелей и прохода.",
+      "topics": [
+        "3D-проект",
+        "визуализация на фото двора",
+        "схема размещения",
+        "замеры",
+        "индивидуальный проект"
+      ],
+      "questions": [
+        "Что входит в бесплатный 3D-проект TERRA?",
+        "Кто покажет детский комплекс на фото двора?"
+      ],
+      "date_published": "2026-12-19",
+      "date_modified": null,
+      "sitemap_lastmod": "2026-12-19",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "adf9cbf2094a8718ef5fe529bfaca19e7fec6fde9d40ff7cef5b82427397389a",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/3d-proekt-detskoy-ploshchadki.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/3d-proekt-detskoy-ploshchadki.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/3d-proekt-detskoy-ploshchadki.md",
+      "headings": [
+        "В 3D видно, что получат дети.",
+        "На фото видно, как площадка смотрится у дома.",
+        "Схема нужна для решения, где поставить комплекс.",
+        "С чего начать."
+      ],
+      "markdown_sha256": "8492956f142ede70eb7c996624d1af8428130640404da1dea6585fa8d534ee09"
+    },
+    {
+      "id": "detskiy-sportivnyy-kompleks-dlya-ulitsy",
+      "title": "Детский спортивный комплекс для улицы: что выбрать для двора",
+      "source_url": "https://terradvor.ru/guides/detskiy-sportivnyy-kompleks-dlya-ulitsy/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как подобрать уличный спортивный комплекс под занятия, которые ребёнок уже любит: висеть, перелезать, карабкаться или придумывать маршрут.",
+      "topics": [
+        "спортивный комплекс",
+        "активные занятия",
+        "рукоход",
+        "турник",
+        "скалодром"
+      ],
+      "questions": [
+        "Как выбрать детский спортивный комплекс для улицы?"
+      ],
+      "date_published": "2026-12-20",
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "eb6183129b1ca3ea5e5736ca88b204d30792aaec0f8648309415c01526e1c0b4",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskiy-sportivnyy-kompleks-dlya-ulitsy.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskiy-sportivnyy-kompleks-dlya-ulitsy.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskiy-sportivnyy-kompleks-dlya-ulitsy.md",
+      "headings": [
+        "Найдите занятие, к которому ребёнок возвращается",
+        "Решите, чем будут заниматься одновременно",
+        "Сравните две комплектации по тому, что ими будут делать"
+      ],
+      "markdown_sha256": "15ac0f440710ffaa8f5cdd4e0cf911a5465d59496eeac4129b12359f19625db8"
+    },
+    {
+      "id": "kak-kupit-detskuyu-ploshchadku",
+      "title": "Как купить детскую площадку для двора под заказ",
+      "source_url": "https://terradvor.ru/guides/kak-kupit-detskuyu-ploshchadku/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как заказать детскую площадку под свой двор, согласовать комплектацию и 3D-проект и проверить итоговую сумму до оплаты.",
+      "topics": [
+        "покупка",
+        "заказ",
+        "расчёт",
+        "цена",
+        "доставка",
+        "сборка",
+        "3D-проект"
+      ],
+      "questions": [
+        "Как купить детскую площадку во двор?",
+        "Что проверить до оплаты комплекса?"
+      ],
+      "date_published": "2026-12-21",
+      "date_modified": null,
+      "sitemap_lastmod": "2026-12-21",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "68c22e29df28f20e413ffa0a60b91d14c76882d4dd1fd6eb1b7c3f3404f89087",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/kak-kupit-detskuyu-ploshchadku.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/kak-kupit-detskuyu-ploshchadku.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/kak-kupit-detskuyu-ploshchadku.md",
+      "headings": [
+        "1. Выберите, что должно быть на площадке",
+        "2. Посмотрите, что именно заказываете",
+        "3. Сверьте заказ до оплаты"
+      ],
+      "markdown_sha256": "cca5a7380682b700f04bcc314a38b03eddba2ad86210f5079ab11c5474eb4f8f"
+    },
+    {
+      "id": "detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya",
+      "title": "Детская площадка под заказ: что можно изменить в комплектации",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Индивидуальное изготовление детских площадок TERRA под ваш двор. Выбор размеров, игровых элементов, цвета и бесплатный 3D-проект.",
+      "topics": [
+        "под заказ",
+        "от производителя",
+        "индивидуальная комплектация",
+        "цвет RAL",
+        "размеры",
+        "3D-проект"
+      ],
+      "questions": [
+        "Что можно изменить при заказе детской площадки от производителя?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "b55b512250701bfe3613c1a3d0b58facce398a4a7e9826bdd6f2d6f2bfc80c89",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-pod-zakaz-ot-proizvoditelya.md",
+      "headings": [
+        "Комплектация под интересы детей",
+        "Размеры и расположение под ваш участок",
+        "Цвет под архитектуру вашего дома"
+      ],
+      "markdown_sha256": "b6aa114fe5b04dd5a561fb12d80d1c76476b2679bb17659f113366096fb5c338"
+    },
+    {
+      "id": "detskaya-ploshchadka-dlya-zagorodnogo-doma",
+      "title": "Детская площадка во дворе загородного дома: игры детей и отдых родителей",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-dlya-zagorodnogo-doma/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как выбрать детскую площадку во двор загородного дома и расположить её рядом с террасой или семейной зоной отдыха. Индивидуальные проекты TERRA.",
+      "topics": [
+        "загородный дом",
+        "частный двор",
+        "семейная зона отдыха",
+        "терраса",
+        "FAMILY",
+        "MAX",
+        "3D-проект"
+      ],
+      "questions": [
+        "Как выбрать детскую площадку для загородного дома?",
+        "Как разместить детские игры рядом с зоной отдыха родителей?"
+      ],
+      "date_published": "2026-12-23",
+      "date_modified": "2026-12-23",
+      "sitemap_lastmod": "2026-12-23",
+      "snapshot_date": "2026-12-23",
+      "source_html_sha256": "14418d25a6e6f74698213f3418299069052c71c698209b3217484fe28a3766a7",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-dlya-zagorodnogo-doma.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-zagorodnogo-doma.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-dlya-zagorodnogo-doma.md",
+      "headings": [
+        "Детская площадка рядом с террасой",
+        "Отдельная семейная зона во дворе",
+        "Как выбрать площадку до изготовления",
+        "Как заказать детскую площадку для своего двора"
+      ],
+      "markdown_sha256": "a67616d37ba7ed30e59ca4fab2efb7fcd7abc7faf6ec94ab12e8ccf40eecbb83"
+    }
+  ]
+}

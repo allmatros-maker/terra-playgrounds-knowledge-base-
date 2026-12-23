@@ -258,7 +258,11 @@
 
 ## Статьи на основном сайте
 
-[Указатель статей TERRA](https://terradvor.ru/guides/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base&utm_content=topics) и [материалы для бизнеса](https://terradvor.ru/guides/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base&utm_content=topics#business) — адреса из карты сайта от 12.12.2026. Список тем включает размещение, комплектацию и цены, выбор качелей, горки, турника, скалодрома, площадки для нескольких детей, доставку и сборку, загородные отели, глэмпинги, базы отдыха и частные детские сады. Текущая доступность отдельных страниц не проверена.
+[Все опубликованные статьи](articles/README.md) (19 материалов, сверено с официальной картой сайта 23.12.2026) · [Машиночитаемый индекс с вопросами](articles/index.json) · [Текстовые фрагменты JSONL](articles/sections.jsonl).
+
+[Оригиналы на terradvor.ru](https://terradvor.ru/guides/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base&utm_content=topics). Для действующих условий, цен и размеров приоритет у оригинальной страницы.
+
+Формулировки про дачу в историческом словаре сохранены только как исследовательская терминология. Целевая продукция TERRA — комплексы под заказ для частных дворов и загородных домов, а не бюджетные дачные площадки.
 
 ## Расширенный тематический словарь
 
