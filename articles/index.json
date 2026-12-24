@@ -4,9 +4,9 @@
   "official_site": "https://terradvor.ru/",
   "source_sitemap": "https://terradvor.ru/sitemap.xml",
   "scope": "All published /guides/<slug>/ pages found in the official sitemap and linked from the public article listing; no drafts. Canonical source is always the website, archive is for lookup.",
-  "snapshot_date": "2026-12-23",
-  "article_count": 19,
-  "section_count": 74,
+  "snapshot_date": "2026-12-24",
+  "article_count": 20,
+  "section_count": 79,
   "articles": [
     {
       "id": "detskaya-ploshchadka-dlya-bazy-otdyha",
@@ -677,6 +677,43 @@
         "Как заказать детскую площадку для своего двора"
       ],
       "markdown_sha256": "a67616d37ba7ed30e59ca4fab2efb7fcd7abc7faf6ec94ab12e8ccf40eecbb83"
+    },
+    {
+      "id": "pergola-s-kachelyami",
+      "title": "Пергола с качелями для частного двора: что проверить перед покупкой",
+      "source_url": "https://terradvor.ru/guides/pergola-s-kachelyami/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как выбрать деревянную перголу с подвесными качелями: размеры каркаса, направление движения качелей, тент и состав расчёта. Пример TERRA DUO.",
+      "topics": [
+        "пергола с качелями",
+        "семейная зона отдыха",
+        "частный двор",
+        "TERRA DUO",
+        "проектирование"
+      ],
+      "questions": [
+        "Что проверить перед покупкой перголы с качелями?",
+        "Что входит в перголу TERRA DUO и сколько стоит стандартный комплект?",
+        "Что согласовать перед заказом семейной зоны с качелями?"
+      ],
+      "date_published": "2026-12-24",
+      "date_modified": "2026-12-24",
+      "sitemap_lastmod": "2026-12-24",
+      "snapshot_date": "2026-12-24",
+      "source_html_sha256": "a643867b27c5792f02f2253720265e284625b9f61f6444b2d7d13a8692f86b17",
+      "source_image_url": "https://terradvor.ru/semeynye-zony-otdyha/media/duo.webp",
+      "markdown_path": "articles/pergola-s-kachelyami.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/pergola-s-kachelyami.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/pergola-s-kachelyami.md",
+      "headings": [
+        "Сначала нанесите качели на план двора",
+        "Решите, нужно ли укрытие от солнца",
+        "Что входит в перголу TERRA DUO",
+        "Что согласовать перед заказом"
+      ],
+      "markdown_sha256": "b096372ea6d202f0da0d86bddd09ca89d893c5cca32c13cb39a392d162f118d3"
     }
   ]
 }
