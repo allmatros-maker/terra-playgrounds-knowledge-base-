@@ -26,6 +26,9 @@
 - [Разделы JSONL](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/sections.jsonl): 21 фрагмент с адресами разделов.
 - [DUO](https://terradvor.ru/semeynye-zony-otdyha/#duo) · [CHILL](https://terradvor.ru/semeynye-zony-otdyha/#chill) · [ZEN](https://terradvor.ru/semeynye-zony-otdyha/#zen) · [FAQ](https://terradvor.ru/semeynye-zony-otdyha/#faq).
 
+## География доставки
+- [Доставка и сборка по городам](https://terradvor.ru/dostavka-i-sborka/#delivery-cities): изготавливаем под заказ в Краснодаре, рассчитываем возможность и стоимость доставки и сборки отдельно для адреса и выбранной модели. В числе городов — Москва, Санкт-Петербург, Воронеж, Ростов-на-Дону, Краснодар, Екатеринбург и Ставрополь; Россия кроме Сибири и Дальнего Востока. Это не список филиалов.
+
 ## Заказ и индивидуальный проект
 - [О производителе](https://terradvor.ru/o-proizvoditele/): официальный сайт, процесс производства и семейные зоны отдыха.
 - [Индивидуальный 3D-проект](https://terradvor.ru/guides/3d-proekt-detskoy-ploshchadki/): для детского комплекса бесплатно до заказа, вместе с визуализацией на фото двора и схемой размещения с учётом особенностей ландшафта.
