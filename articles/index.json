@@ -28,9 +28,9 @@
       ],
       "date_published": null,
       "date_modified": null,
-      "sitemap_lastmod": null,
-      "snapshot_date": "2026-12-23",
-      "source_html_sha256": "88f78a9a8044e51a7ff7fb161287e7868776a5a9f1eb12b5121961a68db6a643",
+      "sitemap_lastmod": "2026-12-23",
+      "snapshot_date": "2026-12-24",
+      "source_html_sha256": "aaab2ecbce3dd40f871709ee79d26cadad7f25fbd46bd1b3ec656e6c96a371ef",
       "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
       "markdown_path": "articles/detskaya-ploshchadka-dlya-bazy-otdyha.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-bazy-otdyha.md",
@@ -40,7 +40,7 @@
         "Запросите смету по частям",
         "Запросить предварительный подбор"
       ],
-      "markdown_sha256": "ecfc0f85e314868a87b8503453ff7dcf3e12fa4ee6595c9e0ec0bf9af00a4595"
+      "markdown_sha256": "77cf79c8427d1f3a64ebb88a30e2dde339a63316263d8e756f4c38d29779fed4"
     },
     {
       "id": "detskaya-ploshchadka-dlya-chastnogo-sada",
@@ -92,9 +92,9 @@
       ],
       "date_published": null,
       "date_modified": null,
-      "sitemap_lastmod": null,
-      "snapshot_date": "2026-12-23",
-      "source_html_sha256": "69882b492e667b4bcea8344d6f312612ed80ba1ceecd86386e4bf84ae90bc27d",
+      "sitemap_lastmod": "2026-12-23",
+      "snapshot_date": "2026-12-24",
+      "source_html_sha256": "8a4f170fcf2491fd637b7212299bf23feaa2a37435024e8a6259b50f45ba158f",
       "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
       "markdown_path": "articles/detskaya-ploshchadka-dlya-glempinga.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-glempinga.md",
@@ -104,7 +104,7 @@
         "Согласуйте вид до расчёта",
         "Запросить предварительный подбор"
       ],
-      "markdown_sha256": "f0efb84b865e0acd66a0429e729361a26b10a92e84d8d15757a391d55858a6ff"
+      "markdown_sha256": "be5ef5cf960807082fadc4b199f49cb24e17dd8fc17344c2e87171bd0286ae95"
     },
     {
       "id": "detskaya-ploshchadka-s-gorkoy",
