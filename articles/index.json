@@ -4,9 +4,9 @@
   "official_site": "https://terradvor.ru/",
   "source_sitemap": "https://terradvor.ru/sitemap.xml",
   "scope": "All published /guides/<slug>/ pages found in the official sitemap and linked from the public article listing; no drafts. Canonical source is always the website, archive is for lookup.",
-  "snapshot_date": "2026-12-24",
-  "article_count": 20,
-  "section_count": 79,
+  "snapshot_date": "2026-12-25",
+  "article_count": 21,
+  "section_count": 83,
   "articles": [
     {
       "id": "detskaya-ploshchadka-dlya-bazy-otdyha",
@@ -714,6 +714,43 @@
         "Что согласовать перед заказом"
       ],
       "markdown_sha256": "b096372ea6d202f0da0d86bddd09ca89d893c5cca32c13cb39a392d162f118d3"
+    },
+    {
+      "id": "pergola-s-setochnym-lezhakom",
+      "title": "Пергола с сеточным лежаком: что проверить перед заказом",
+      "source_url": "https://terradvor.ru/guides/pergola-s-setochnym-lezhakom/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как выбрать место для перголы с сеткой для лежания, учесть проходы и затенение. Сравнение TERRA ZEN и CHILL: размеры, комплектация, цены.",
+      "topics": [
+        "пергола с сеточным лежаком",
+        "сетка для лежания",
+        "семейная зона отдыха",
+        "TERRA CHILL",
+        "TERRA ZEN",
+        "частный двор"
+      ],
+      "questions": [
+        "Что проверить перед заказом перголы с сеточным лежаком?",
+        "Чем отличаются TERRA ZEN и CHILL, сколько стоят стандартные комплекты?",
+        "Как согласовать допустимую нагрузку и установку сеточного лежака?"
+      ],
+      "date_published": "2026-12-25",
+      "date_modified": "2026-12-25",
+      "sitemap_lastmod": "2026-12-25",
+      "snapshot_date": "2026-12-25",
+      "source_html_sha256": "42051205802b6b61aa36c6fdb977c55daa3a96a359a9e5fffaef2b9a52163383",
+      "source_image_url": "https://terradvor.ru/semeynye-zony-otdyha/media/zen.webp",
+      "markdown_path": "articles/pergola-s-setochnym-lezhakom.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/pergola-s-setochnym-lezhakom.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/pergola-s-setochnym-lezhakom.md",
+      "headings": [
+        "Выберите место, где вам будет удобно отдыхать",
+        "Две модели с сеточным лежаком",
+        "Что проверить до оплаты"
+      ],
+      "markdown_sha256": "bb8533903562c4586f2086012a9dfd01728bfeaca849f7fb6013e05ebcd90a2b"
     }
   ]
 }
