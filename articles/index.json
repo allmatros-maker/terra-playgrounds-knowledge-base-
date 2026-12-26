@@ -4,9 +4,9 @@
   "official_site": "https://terradvor.ru/",
   "source_sitemap": "https://terradvor.ru/sitemap.xml",
   "scope": "All published /guides/<slug>/ pages found in the official sitemap and linked from the public article listing; no drafts. Canonical source is always the website, archive is for lookup.",
-  "snapshot_date": "2026-12-25",
-  "article_count": 21,
-  "section_count": 83,
+  "snapshot_date": "2026-12-26",
+  "article_count": 22,
+  "section_count": 88,
   "articles": [
     {
       "id": "detskaya-ploshchadka-dlya-bazy-otdyha",
@@ -751,6 +751,45 @@
         "Что проверить до оплаты"
       ],
       "markdown_sha256": "bb8533903562c4586f2086012a9dfd01728bfeaca849f7fb6013e05ebcd90a2b"
+    },
+    {
+      "id": "detskiy-kompleks-s-setkoy-dlya-lazaniya",
+      "title": "Детский комплекс с сеткой для лазания: что проверить перед заказом",
+      "source_url": "https://terradvor.ru/guides/detskiy-kompleks-s-setkoy-dlya-lazaniya/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Как расположить сетку для лазания во дворе, какие вопросы задать производителю. Сравнение моделей TERRA FAMILY, ACTIVE и MAX: размер, комплектация, цена.",
+      "topics": [
+        "детский комплекс с сеткой",
+        "сетка для лазания",
+        "TERRA FAMILY",
+        "TERRA ACTIVE",
+        "TERRA MAX",
+        "частный двор"
+      ],
+      "questions": [
+        "Что проверить перед заказом детского комплекса с сеткой для лазания?",
+        "Как расположить сетку для лазания рядом с качелями?",
+        "Чем отличаются FAMILY, ACTIVE и MAX с сеткой?",
+        "Можно ли заказать дополнительную горизонтальную сеть для лазания?"
+      ],
+      "date_published": "2026-12-26",
+      "date_modified": "2026-12-26",
+      "sitemap_lastmod": "2026-12-26",
+      "snapshot_date": "2026-12-26",
+      "source_html_sha256": "9e891d2a20c6dbe931738e96ad488d41f746bb937a863bfa9a04250d018d34d1",
+      "source_image_url": "https://terradvor.ru/posters/FAMILY.webp",
+      "markdown_path": "articles/detskiy-kompleks-s-setkoy-dlya-lazaniya.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskiy-kompleks-s-setkoy-dlya-lazaniya.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskiy-kompleks-s-setkoy-dlya-lazaniya.md",
+      "headings": [
+        "Уточните, как ребёнок будет пользоваться сеткой",
+        "Посмотрите на расположение рядом с качелями",
+        "Сравните три модели TERRA",
+        "Что согласовать с производителем"
+      ],
+      "markdown_sha256": "5377cfe448c0f5668a3cbd2724ac7526d95a86b9e53dc488cc7549f06555e9df"
     }
   ]
 }
