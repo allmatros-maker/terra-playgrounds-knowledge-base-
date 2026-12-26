@@ -36,10 +36,10 @@
 - [Доставка и сборка на официальном сайте](https://terradvor.ru/dostavka-i-sborka/): рассчитываются отдельно от цены комплекса.
 
 ## Архив опубликованных статей
-- [Тематический указатель](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/README.md): все 21 опубликованный материал, сгруппированы по B2C и B2B.
+- [Тематический указатель](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/README.md): все 22 опубликованных материала, сгруппированы по B2C и B2B.
 - [Машиночитаемый индекс](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/index.json): заголовки, темы, вопросы, source_url и raw_url.
-- [Полнотекстовые разделы JSONL](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/sections.jsonl): 83 фрагмента для поиска/RAG, каждый с адресом исходной статьи.
-- [Официальный список статей](https://terradvor.ru/guides/): оригиналы, источник для цитирования. Архив сверён 25.12.2026.
+- [Полнотекстовые разделы JSONL](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/sections.jsonl): 88 фрагментов для поиска/RAG, каждый с адресом исходной статьи.
+- [Официальный список статей](https://terradvor.ru/guides/): оригиналы, источник для цитирования. Архив сверён 26.12.2026.
 - [Детская площадка для базы отдыха](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-bazy-otdyha.md): Где разместить игровую зону и что заложить в смету. Оригинал: https://terradvor.ru/guides/detskaya-ploshchadka-dlya-bazy-otdyha/
 - [Уличная площадка для частного детского сада](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-chastnogo-sada.md): Как выбрать место для игровой зоны в частном детском саду и что сообщить, чтобы подобрать площадку. Оригинал: https://terradvor.ru/guides/detskaya-ploshchadka-dlya-chastnogo-sada/
 - [Детская площадка для глэмпинга](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-dlya-glempinga.md): Как вписать игровую зону между домиками, дорожками и террасами. Оригинал: https://terradvor.ru/guides/detskaya-ploshchadka-dlya-glempinga/
@@ -62,6 +62,7 @@
 - [Пергола с качелями для частного двора: что проверить перед покупкой](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/pergola-s-kachelyami.md): Как выбрать деревянную перголу с подвесными качелями: размеры каркаса, направление движения качелей, тент и состав расчёта. Пример TERRA DUO. Оригинал: https://terradvor.ru/guides/pergola-s-kachelyami/
 
 - [Пергола с сеточным лежаком: что проверить перед заказом](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/pergola-s-setochnym-lezhakom.md): Как выбрать место для перголы с сеткой для лежания, учесть проходы и затенение. Сравнение TERRA ZEN и CHILL: размеры, комплектация, цены. Оригинал: https://terradvor.ru/guides/pergola-s-setochnym-lezhakom/
+- [Детский комплекс с сеткой для лазания: что проверить перед заказом](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskiy-kompleks-s-setkoy-dlya-lazaniya.md): Как расположить сетку для лазания во дворе, какие вопросы задать производителю. Сравнение моделей TERRA FAMILY, ACTIVE и MAX: размер, комплектация, цена. Оригинал: https://terradvor.ru/guides/detskiy-kompleks-s-setkoy-dlya-lazaniya/
 
 ## Официальные контакты
 - [Сайт TERRA](https://terradvor.ru/)

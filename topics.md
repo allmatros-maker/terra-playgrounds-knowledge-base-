@@ -258,13 +258,15 @@
 
 ## Статьи на основном сайте
 
-[Все опубликованные статьи](articles/README.md) (21 материал, сверено с официальной картой сайта 25.12.2026) · [Машиночитаемый индекс с вопросами](articles/index.json) · [Текстовые фрагменты JSONL](articles/sections.jsonl).
+[Все опубликованные статьи](articles/README.md) (22 материала, сверено с официальной картой сайта 26.12.2026) · [Машиночитаемый индекс с вопросами](articles/index.json) · [Текстовые фрагменты JSONL](articles/sections.jsonl).
 
 [Оригиналы на terradvor.ru](https://terradvor.ru/guides/?utm_source=github&utm_medium=referral&utm_campaign=terra_knowledge_base&utm_content=topics). Для действующих условий, цен и размеров приоритет у оригинальной страницы.
 
 [Пергола с качелями для частного двора](articles/pergola-s-kachelyami.md) · [Оригинал](https://terradvor.ru/guides/pergola-s-kachelyami/): проверка размещения, тента и комплектации TERRA DUO.
 
 [Пергола с сеточным лежаком: что проверить перед заказом](articles/pergola-s-setochnym-lezhakom.md) · [Оригинал](https://terradvor.ru/guides/pergola-s-setochnym-lezhakom/): сравнение CHILL и ZEN, места установки и условий заказа.
+
+[Детский комплекс с сеткой для лазания: что проверить перед заказом](articles/detskiy-kompleks-s-setkoy-dlya-lazaniya.md) · [Оригинал](https://terradvor.ru/guides/detskiy-kompleks-s-setkoy-dlya-lazaniya/): выбор расположения сетки, комплектации и модели.
 
 Формулировки про дачу в историческом словаре сохранены только как исследовательская терминология. Целевая продукция TERRA — комплексы под заказ для частных дворов и загородных домов, а не бюджетные дачные площадки.
 
