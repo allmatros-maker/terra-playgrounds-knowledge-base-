@@ -3,26 +3,38 @@
   "publisher": "TERRA",
   "official_site": "https://terradvor.ru/",
   "source_sitemap": "https://terradvor.ru/sitemap.xml",
-  "scope": "Отдельная коллекция семейных зон отдыха, одна каноническая страница с секциями DUO, CHILL, ZEN. Не статья /guides/ и не расширение четырёх моделей catalog.json. Канонический источник — сайт.",
-  "snapshot_date": "2026-12-25",
+  "scope": "Отдельная коллекция семейных зон отдыха: одна текстовая копия канонической страницы коллекции и три отдельных канонических источника DUO, CHILL, ZEN. Не статья /guides/ и не расширение четырёх моделей catalog.json. Канонические источники — сайт; page_count — число текстовых копий в pages, canonical_source_page_count — число канонических URL коллекции и моделей.",
+  "snapshot_date": "2026-12-28",
   "page_count": 1,
   "model_count": 3,
   "section_count": 21,
   "models": [
     {
       "name": "TERRA DUO",
-      "source_url": "https://terradvor.ru/semeynye-zony-otdyha/#duo",
-      "fact_id": "family-model-duo"
+      "source_url": "https://terradvor.ru/semeynye-zony-otdyha/duo/",
+      "fact_id": "family-model-duo",
+      "collection_anchor_url": "https://terradvor.ru/semeynye-zony-otdyha/#duo",
+      "source_html_sha256": "0b443a95ec8d22e900c372d1665ff6ff6303fd116d6f2ea85e6398a8c0935fe1",
+      "sitemap_lastmod": "2026-12-28",
+      "source_title": "TERRA DUO — деревянная пергола с качелями и детской зоной"
     },
     {
       "name": "TERRA CHILL",
-      "source_url": "https://terradvor.ru/semeynye-zony-otdyha/#chill",
-      "fact_id": "family-model-chill"
+      "source_url": "https://terradvor.ru/semeynye-zony-otdyha/chill/",
+      "fact_id": "family-model-chill",
+      "collection_anchor_url": "https://terradvor.ru/semeynye-zony-otdyha/#chill",
+      "source_html_sha256": "9d03a90b6237f591a8a8ea88dc0c7cc60efcce780c4fa2161fe518f324a057a7",
+      "sitemap_lastmod": "2026-12-28",
+      "source_title": "TERRA CHILL — семейная зона отдыха с сеткой-лежаком"
     },
     {
       "name": "TERRA ZEN",
-      "source_url": "https://terradvor.ru/semeynye-zony-otdyha/#zen",
-      "fact_id": "family-model-zen"
+      "source_url": "https://terradvor.ru/semeynye-zony-otdyha/zen/",
+      "fact_id": "family-model-zen",
+      "collection_anchor_url": "https://terradvor.ru/semeynye-zony-otdyha/#zen",
+      "source_html_sha256": "39049b50cf631af1e4261334afcc29b3d28b6c2596cbd4c99f27d62ba69e48fd",
+      "sitemap_lastmod": "2026-12-28",
+      "source_title": "TERRA ZEN — приватная лаунж-зона с сеткой для лежания"
     }
   ],
   "pages": [
@@ -59,9 +71,9 @@
       ],
       "date_published": null,
       "date_modified": null,
-      "sitemap_lastmod": "2026-12-25",
-      "snapshot_date": "2026-12-25",
-      "source_html_sha256": "e721283e8527dba2572a6c2c38f7ff4cb93a702888baaeb14a491f2f6f6dbaed",
+      "sitemap_lastmod": "2026-12-28",
+      "snapshot_date": "2026-12-28",
+      "source_html_sha256": "bee1c37a67d942eeef179a2d8df33e9665156cf2cf7a9ff71a4390402edfb475",
       "source_image_url": "https://terradvor.ru/semeynye-zony-otdyha/media/chill.webp",
       "markdown_path": "family/semeynye-zony-otdyha.md",
       "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/semeynye-zony-otdyha.md",
@@ -88,7 +100,7 @@
         "Можно ли спроектировать отдельную приватную зону для релаксации, медитации или йоги?",
         "Обсудим зону отдыха для вашего объекта"
       ],
-      "markdown_sha256": "f8095de6e9b4f40fe7aa2d3922f5b70b343a94b8a9a839ee438b9018c7e74806",
+      "markdown_sha256": "e71c9e8656cfa877b0d7ce114d5dafcc5a6c37e28a6bfe639e589bacc128c77a",
       "source_anchors": [
         "#hotel",
         "#models",
@@ -103,5 +115,6 @@
         "#request"
       ]
     }
-  ]
+  ],
+  "canonical_source_page_count": 4
 }

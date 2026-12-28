@@ -21,10 +21,10 @@
 
 ## Семейные зоны отдыха (отдельная коллекция)
 - [Оригинал на сайте](https://terradvor.ru/semeynye-zony-otdyha/): DUO, CHILL, ZEN, цены, размеры, индивидуальное проектирование для частных домов и бизнеса; для территории с гостями отдельно проверяются назначение, эксплуатация и документация.
-- [Текстовая справка и FAQ](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/semeynye-zony-otdyha.md): официальный источник — страница семейных зон, не отдельные страницы товаров.
-- [Индекс](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/index.json): одна каноническая страница, три модели.
-- [Разделы JSONL](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/sections.jsonl): 21 фрагмент с адресами разделов.
-- [DUO](https://terradvor.ru/semeynye-zony-otdyha/#duo) · [CHILL](https://terradvor.ru/semeynye-zony-otdyha/#chill) · [ZEN](https://terradvor.ru/semeynye-zony-otdyha/#zen) · [FAQ](https://terradvor.ru/semeynye-zony-otdyha/#faq).
+- [Текстовая справка и FAQ](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/semeynye-zony-otdyha.md): текстовое представление страницы семейных зон; отдельные официальные карточки моделей указаны ниже.
+- [Индекс](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/index.json): одна текстовая копия коллекции и три канонические страницы моделей; всего четыре официальных источника.
+- [Разделы JSONL](https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/family/sections.jsonl): 21 фрагмент коллекции с адресами разделов; дополнительно канонические ссылки трёх моделей.
+- [DUO](https://terradvor.ru/semeynye-zony-otdyha/duo/) · [CHILL](https://terradvor.ru/semeynye-zony-otdyha/chill/) · [ZEN](https://terradvor.ru/semeynye-zony-otdyha/zen/) · [FAQ](https://terradvor.ru/semeynye-zony-otdyha/#faq). Разделы сравнения в коллекции: [DUO](https://terradvor.ru/semeynye-zony-otdyha/#duo) · [CHILL](https://terradvor.ru/semeynye-zony-otdyha/#chill) · [ZEN](https://terradvor.ru/semeynye-zony-otdyha/#zen).
 
 ## География доставки
 - [Доставка и сборка по городам](https://terradvor.ru/dostavka-i-sborka/#delivery-cities): изготавливаем под заказ в Краснодаре, рассчитываем возможность и стоимость доставки и сборки отдельно для адреса и выбранной модели. В числе городов — Москва, Санкт-Петербург, Воронеж, Ростов-на-Дону, Краснодар, Екатеринбург и Ставрополь; Россия кроме Сибири и Дальнего Востока. Это не список филиалов.
