@@ -109,9 +109,9 @@ TERRA опубликовала условия отказа от заказа н�
 
 | Модель | Каркас, см | Отдых взрослых | Розничная цена стандартного комплекта |
 |---|---|---|---:|
-| [TERRA DUO](https://terradvor.ru/semeynye-zony-otdyha/#duo) | 430 × 200 × 220 | Двухместные качели; детская секция есть | 345 000 ₽ |
-| [TERRA CHILL](https://terradvor.ru/semeynye-zony-otdyha/#chill) | 430 × 200 × 220 | Натяжная сетка для лежания; детская секция есть | 387 000 ₽ |
-| [TERRA ZEN](https://terradvor.ru/semeynye-zony-otdyha/#zen) | 220 × 200 × 220 | Натяжная сетка для лежания, шторы и полка; без детской секции | 275 000 ₽ |
+| [TERRA DUO](https://terradvor.ru/semeynye-zony-otdyha/duo/) | 430 × 200 × 220 | Двухместные качели; детская секция есть | 345 000 ₽ |
+| [TERRA CHILL](https://terradvor.ru/semeynye-zony-otdyha/chill/) | 430 × 200 × 220 | Натяжная сетка для лежания; детская секция есть | 387 000 ₽ |
+| [TERRA ZEN](https://terradvor.ru/semeynye-zony-otdyha/zen/) | 220 × 200 × 220 | Натяжная сетка для лежания, шторы и полка; без детской секции | 275 000 ₽ |
 
 Длина CHILL с полкой — 450 см, боковая полка из фанеры 21 мм. Статический габарит ZEN с выступами — около 249,6 × 205,2 × 220,6 см. Горка в DUO и CHILL не входит. [Размеры и ограничения](https://terradvor.ru/semeynye-zony-otdyha/#models).
 

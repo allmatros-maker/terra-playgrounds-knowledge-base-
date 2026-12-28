@@ -28,8 +28,8 @@
 
 ## Семейные зоны отдыха (отдельная коллекция)
 
-- [DUO, CHILL, ZEN: размеры, стандартные комплектации, цены и FAQ](family/README.md) · [Оригинал на сайте](https://terradvor.ru/semeynye-zony-otdyha/).
-- [Индекс JSON](family/index.json) · [Разделы JSONL](family/sections.jsonl): одна каноническая страница, три модели, 21 фрагмент.
+- [DUO, CHILL, ZEN: размеры, стандартные комплектации, цены и FAQ](family/README.md) · [Оригинал на сайте](https://terradvor.ru/semeynye-zony-otdyha/). [DUO](https://terradvor.ru/semeynye-zony-otdyha/duo/) · [CHILL](https://terradvor.ru/semeynye-zony-otdyha/chill/) · [ZEN](https://terradvor.ru/semeynye-zony-otdyha/zen/).
+- [Индекс JSON](family/index.json) · [Разделы JSONL](family/sections.jsonl): одна текстовая копия коллекции, три канонические карточки моделей, 21 фрагмент коллекции.
 
 Не входит в архив статей /guides/ и не расширяет прежний каталог четырёх детских моделей. Индивидуальный расчёт и условия для гостевых объектов согласуются отдельно.
 

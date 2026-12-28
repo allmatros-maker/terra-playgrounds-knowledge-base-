@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publisher": "TERRA",
-  "scope": "Только факты, сверенные с опубликованными материалами производителя; не независимая верификация. Исходные 18 фактов относятся к прежнему срезу данных; восемь фактов с префиксом family- — отдельная коллекция по её собственной странице.",
+  "scope": "Только факты, сверенные с опубликованными материалами производителя; не независимая верификация. Исходные 18 фактов относятся к прежнему срезу данных; восемь фактов с префиксом family- — отдельная коллекция по её собственной странице и отдельным страницам моделей.",
   "checked_at": "2026-12-23",
   "website_source_revision": "ede46ffd450dadc314e5e9dd9c476d6361314af7",
   "catalog_revision": "2026-12-15",
@@ -307,11 +307,12 @@
       },
       "source_type": "manufacturer_public",
       "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/duo/",
         "https://terradvor.ru/semeynye-zony-otdyha/#duo",
         "https://terradvor.ru/semeynye-zony-otdyha/#models",
         "https://terradvor.ru/semeynye-zony-otdyha/#requirements"
       ],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-28",
       "qualifier": "Стандартный комплект; розничная цена, доставка и сборка отдельно. Размеры каркаса/статические габариты не являются безопасной зоной установки; 3D-визуализация не свидетельствует о монтаже."
     },
     {
@@ -337,11 +338,12 @@
       },
       "source_type": "manufacturer_public",
       "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/chill/",
         "https://terradvor.ru/semeynye-zony-otdyha/#chill",
         "https://terradvor.ru/semeynye-zony-otdyha/#models",
         "https://terradvor.ru/semeynye-zony-otdyha/#requirements"
       ],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-28",
       "qualifier": "Стандартный комплект; розничная цена, доставка и сборка отдельно. Размеры каркаса/статические габариты не являются безопасной зоной установки; 3D-визуализация не свидетельствует о монтаже."
     },
     {
@@ -368,11 +370,12 @@
       },
       "source_type": "manufacturer_public",
       "source_urls": [
+        "https://terradvor.ru/semeynye-zony-otdyha/zen/",
         "https://terradvor.ru/semeynye-zony-otdyha/#zen",
         "https://terradvor.ru/semeynye-zony-otdyha/#models",
         "https://terradvor.ru/semeynye-zony-otdyha/#requirements"
       ],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-28",
       "qualifier": "Стандартный комплект; розничная цена, доставка и сборка отдельно. Размеры каркаса/статические габариты не являются безопасной зоной установки; 3D-визуализация не свидетельствует о монтаже."
     },
     {
@@ -447,8 +450,28 @@
     "source_url": "https://terradvor.ru/semeynye-zony-otdyha/",
     "index_path": "family/index.json",
     "section_path": "family/sections.jsonl",
-    "source_html_sha256": "9679e3dcea7d7e0005965f2afb25fb0e022e79b91907fd3b15f33fee8a4e6185",
-    "checked_at": "2026-12-24",
-    "website_source_revision": "0f10f6261a03795e368669c9e39fdc8de095d1dd"
+    "source_html_sha256": "bee1c37a67d942eeef179a2d8df33e9665156cf2cf7a9ff71a4390402edfb475",
+    "checked_at": "2026-12-28",
+    "website_source_revision": "05640f118fe7531dfdf7e45b6178f72f9c33ed74",
+    "model_sources": [
+      {
+        "model": "TERRA DUO",
+        "source_url": "https://terradvor.ru/semeynye-zony-otdyha/duo/",
+        "collection_anchor_url": "https://terradvor.ru/semeynye-zony-otdyha/#duo",
+        "source_html_sha256": "0b443a95ec8d22e900c372d1665ff6ff6303fd116d6f2ea85e6398a8c0935fe1"
+      },
+      {
+        "model": "TERRA CHILL",
+        "source_url": "https://terradvor.ru/semeynye-zony-otdyha/chill/",
+        "collection_anchor_url": "https://terradvor.ru/semeynye-zony-otdyha/#chill",
+        "source_html_sha256": "9d03a90b6237f591a8a8ea88dc0c7cc60efcce780c4fa2161fe518f324a057a7"
+      },
+      {
+        "model": "TERRA ZEN",
+        "source_url": "https://terradvor.ru/semeynye-zony-otdyha/zen/",
+        "collection_anchor_url": "https://terradvor.ru/semeynye-zony-otdyha/#zen",
+        "source_html_sha256": "39049b50cf631af1e4261334afcc29b3d28b6c2596cbd4c99f27d62ba69e48fd"
+      }
+    ]
   }
 }
