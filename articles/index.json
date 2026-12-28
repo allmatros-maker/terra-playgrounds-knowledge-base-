@@ -4,9 +4,9 @@
   "official_site": "https://terradvor.ru/",
   "source_sitemap": "https://terradvor.ru/sitemap.xml",
   "scope": "All published /guides/<slug>/ pages found in the official sitemap and linked from the public article listing; no drafts. Canonical source is always the website, archive is for lookup.",
-  "snapshot_date": "2026-12-26",
-  "article_count": 22,
-  "section_count": 88,
+  "snapshot_date": "2026-12-28",
+  "article_count": 23,
+  "section_count": 93,
   "articles": [
     {
       "id": "detskaya-ploshchadka-dlya-bazy-otdyha",
@@ -790,6 +790,45 @@
         "Что согласовать с производителем"
       ],
       "markdown_sha256": "5377cfe448c0f5668a3cbd2724ac7526d95a86b9e53dc488cc7549f06555e9df"
+    },
+    {
+      "id": "launzh-zona-mebel-ili-pergola",
+      "title": "Лаунж-зона во дворе: когда хватит садовой мебели, а когда нужна пергола",
+      "source_url": "https://terradvor.ru/guides/launzh-zona-mebel-ili-pergola/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Сравниваем два варианта для частного двора: места для гостей на террасе и отдельный уголок для чтения в саду. Что проверить на участке до заказа.",
+      "topics": [
+        "лаунж-зона во дворе",
+        "садовая мебель",
+        "пергола",
+        "TERRA ZEN",
+        "TERRA CHILL",
+        "семейный отдых"
+      ],
+      "questions": [
+        "Когда достаточно садовой мебели, а когда нужна пергола?",
+        "Как проверить место для отдельной зоны отдыха во дворе?",
+        "Чем ZEN отличается от CHILL при сравнении лаунж-зон?",
+        "Что сравнивать в расчёте для мебели и перголы?"
+      ],
+      "date_published": "2026-12-27",
+      "date_modified": "2026-12-27",
+      "sitemap_lastmod": "2026-12-27",
+      "snapshot_date": "2026-12-28",
+      "source_html_sha256": "cdd7a3ad5a580b1d3a12dae697904d7a104335a36424b9a899bb8e79ee854b0d",
+      "source_image_url": "https://terradvor.ru/semeynye-zony-otdyha/media/zen.webp",
+      "markdown_path": "articles/launzh-zona-mebel-ili-pergola.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/launzh-zona-mebel-ili-pergola.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/launzh-zona-mebel-ili-pergola.md",
+      "headings": [
+        "За столом не хватает мест",
+        "Хочется уйти с террасы в сад",
+        "Когда нужны и игра, и отдых",
+        "Что сравнивать в двух предложениях"
+      ],
+      "markdown_sha256": "e288a66c410bc0ec09d29464d85cd631b4baa9c3325c8e7af545345f14187988"
     }
   ]
 }
