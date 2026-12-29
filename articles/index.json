@@ -4,9 +4,9 @@
   "official_site": "https://terradvor.ru/",
   "source_sitemap": "https://terradvor.ru/sitemap.xml",
   "scope": "All published /guides/<slug>/ pages found in the official sitemap and linked from the public article listing; no drafts. Canonical source is always the website, archive is for lookup.",
-  "snapshot_date": "2026-12-28",
-  "article_count": 23,
-  "section_count": 93,
+  "snapshot_date": "2026-12-29",
+  "article_count": 24,
+  "section_count": 99,
   "articles": [
     {
       "id": "detskaya-ploshchadka-dlya-bazy-otdyha",
@@ -829,6 +829,46 @@
         "Что сравнивать в двух предложениях"
       ],
       "markdown_sha256": "e288a66c410bc0ec09d29464d85cd631b4baa9c3325c8e7af545345f14187988"
+    },
+    {
+      "id": "detskaya-ploshchadka-pod-klyuch",
+      "title": "Детская площадка под ключ для частного дома: стоимость и что входит в заказ",
+      "source_url": "https://terradvor.ru/guides/detskaya-ploshchadka-pod-klyuch/",
+      "language": "ru",
+      "publisher": "TERRA",
+      "audience": "B2C",
+      "description": "Детские площадки под заказ. Цены моделей, бесплатный 3D-проект, индивидуальный расчёт доставки и сборки.",
+      "topics": [
+        "детская площадка под ключ",
+        "частный двор",
+        "цены моделей",
+        "индивидуальный 3D-проект",
+        "доставка и сборка",
+        "ландшафтный дизайнер"
+      ],
+      "questions": [
+        "Сколько стоит детская площадка под ключ для частного дома?",
+        "Что входит в индивидуальный проект?",
+        "Что проверить перед оплатой?",
+        "Какой срок изготовления?"
+      ],
+      "date_published": null,
+      "date_modified": null,
+      "sitemap_lastmod": null,
+      "snapshot_date": "2026-12-29",
+      "source_html_sha256": "d942b33d12a92cf8d6a193a1aba1d5f0727f274573c5743814507a378d55bef4",
+      "source_image_url": "https://terradvor.ru/assets/img/yard.webp",
+      "markdown_path": "articles/detskaya-ploshchadka-pod-klyuch.md",
+      "raw_url": "https://raw.githubusercontent.com/allmatros-maker/terra-playgrounds-knowledge-base-/main/articles/detskaya-ploshchadka-pod-klyuch.md",
+      "github_url": "https://github.com/allmatros-maker/terra-playgrounds-knowledge-base-/blob/main/articles/detskaya-ploshchadka-pod-klyuch.md",
+      "headings": [
+        "Сколько стоит детская площадка под ключ",
+        "Что входит в индивидуальный проект",
+        "Что проверить перед оплатой",
+        "Срок изготовления",
+        "Получите расчёт для своего двора"
+      ],
+      "markdown_sha256": "7c5d73972f45ae72260385e79a916278b9dab7ca6d94abd5531f2168ff692440"
     }
   ]
 }
